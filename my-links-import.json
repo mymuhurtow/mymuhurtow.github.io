@@ -1,0 +1,3832 @@
+{
+ "app": "link-vault",
+ "version": 1,
+ "groups": [
+  {
+   "name": "Web Design Assets",
+   "links": [
+    {
+     "title": "Applicant's Information",
+     "url": "https://arafatthemaster.github.io/MyInfo/"
+    },
+    {
+     "title": "CBG - HRM",
+     "url": "https://people.cbg.com.bd/"
+    },
+    {
+     "title": "photobip",
+     "url": "https://photobip.com/"
+    },
+    {
+     "title": "SynthID Remover",
+     "url": "https://removesynthid.io/"
+    }
+   ]
+  },
+  {
+   "name": "My Courses",
+   "links": [
+    {
+     "title": "Coders Foundation",
+     "url": "https://codersfoundation.com/"
+    },
+    {
+     "title": "Programming-Hero",
+     "url": "https://web.programming-hero.com/dashboard"
+    },
+    {
+     "title": "BIDDABARI",
+     "url": "https://biddabari.com/student/course-contents/1234/11-20th-Grade-Gold-Live-Batch-11"
+    },
+    {
+     "title": "Learn with Shahan",
+     "url": "https://learnengwithshahan.com/student/enrolled/courses"
+    },
+    {
+     "title": "Math Foundation",
+     "url": "https://www.facebook.com/groups/2301235896920316/announcements"
+    },
+    {
+     "title": "REM Study Group",
+     "url": "https://www.facebook.com/groups/1129984791997345/"
+    },
+    {
+     "title": "English : Bk Update Study",
+     "url": "https://www.youtube.com/@bkupdatestudy2343/playlists"
+    },
+    {
+     "title": "Math : Mahmudul Parvez",
+     "url": "https://www.youtube.com/@MahmudulParvez/playlists"
+    },
+    {
+     "title": "Freehand English Writting",
+     "url": "https://docs.google.com/spreadsheets/d/1G78H6bDAtcs-wEFN4yDRW7vzAtdtiz-2-g3BFeMW9zI/edit?usp=drivesdk"
+    },
+    {
+     "title": "Bengali Typing-Test",
+     "url": "https://10fastfingers.com/typing-test/bengali"
+    },
+    {
+     "title": "English Typing-Test",
+     "url": "https://10fastfingers.com/typing-test/english"
+    },
+    {
+     "title": "Manage Website",
+     "url": "https://github.com/ArafatTheMaster"
+    }
+   ]
+  },
+  {
+   "name": "Institutions",
+   "links": [
+    {
+     "title": "Instructory",
+     "url": "https://instructory.net/"
+    },
+    {
+     "title": "10 Minute School",
+     "url": "https://10minuteschool.com/"
+    },
+    {
+     "title": "চাকরি প্রস্তুতি কোর্সসমূহ",
+     "url": "https://10minuteschool.com/jobs-prep/"
+    },
+    {
+     "title": "Udemy",
+     "url": "https://www.udemy.com/"
+    },
+    {
+     "title": "W3Schools",
+     "url": "https://www.w3schools.com/"
+    },
+    {
+     "title": "W3 Schools IN",
+     "url": "https://www.w3schools.in/"
+    },
+    {
+     "title": "Web Coach",
+     "url": "http://www.webcoachbd.com/"
+    },
+    {
+     "title": "Tutorial Republic",
+     "url": "https://www.tutorialrepublic.com/"
+    },
+    {
+     "title": "Lorem Ipsum",
+     "url": "https://www.lipsum.com/"
+    },
+    {
+     "title": "Automated Content",
+     "url": "https://withminta.com/"
+    }
+   ]
+  },
+  {
+   "name": "Job Apply",
+   "links": [
+    {
+     "title": "All Jobs",
+     "url": "https://alljobs.teletalk.com.bd/bn/"
+    },
+    {
+     "title": "Job Assistant",
+     "url": "https://sattacademy.com/job-category"
+    },
+    {
+     "title": "DC Office, Panchagarh",
+     "url": "http://dcpanchagarh.teletalk.com.bd/"
+    },
+    {
+     "title": "Zila Parishad, Panchagarh",
+     "url": "https://zppanchagarh.teletalk.com.bd/"
+    },
+    {
+     "title": "প্রাইমারি শিক্ষক নিয়োগ ২০২৫",
+     "url": "http://dpe.teletalk.com.bd/"
+    },
+    {
+     "title": "Civil Surgeon Office, Panchagarh",
+     "url": "http://cspgr.teletalk.com.bd/"
+    },
+    {
+     "title": "Customs, Excise & VAT Commission",
+     "url": "http://rangpurvat.teletalk.com.bd/"
+    },
+    {
+     "title": "প্রাথমিক শিক্ষা অধিদপ্তর",
+     "url": "https://dper.teletalk.com.bd/"
+    },
+    {
+     "title": "প্রাইমারি প্রধান শিক্ষক নিয়োগ",
+     "url": "http://bpsc.teletalk.com.bd/ncad/apply.php"
+    },
+    {
+     "title": "খাদ্য অধিদপ্তর",
+     "url": "http://dgfood.teletalk.com.bd/"
+    },
+    {
+     "title": "Bangladesh Bureau of Statistics",
+     "url": "http://bbs.teletalk.com.bd/index.php"
+    }
+   ]
+  },
+  {
+   "name": "Live Project",
+   "links": [
+    {
+     "title": "Open Directory-Finder",
+     "url": "https://ewasion.github.io/opendirectory-finder/"
+    },
+    {
+     "title": "WINDOWS SHORT CUT",
+     "url": "https://arafatthemaster.github.io/creative.github.io/Text Document/Short CUT.txt"
+    }
+   ]
+  },
+  {
+   "name": "Download Videos & Images",
+   "links": [
+    {
+     "title": "Facebook Videos",
+     "url": "https://fdown.net/index.php"
+    },
+    {
+     "title": "Instagram Videos",
+     "url": "https://instavideosave.net/"
+    },
+    {
+     "title": "YouTube Video Downloader1",
+     "url": "https://yt5s.biz/enxj100/"
+    },
+    {
+     "title": "YouTube Video Downloader2",
+     "url": "https://www.y2mate.com/en948"
+    },
+    {
+     "title": "YouTube Videos",
+     "url": "https://ssyoutube.com/en565/"
+    },
+    {
+     "title": "YouTube Multi Downloader",
+     "url": "https://youtubemultidownloader.net/playlists.html"
+    },
+    {
+     "title": "YT Cutter",
+     "url": "https://ytcutter.link/"
+    },
+    {
+     "title": "YouTube to MP3",
+     "url": "https://ytmp3.nu/"
+    }
+   ]
+  },
+  {
+   "name": "YouTube Tools",
+   "links": [
+    {
+     "title": "Brand Channel Creation",
+     "url": "https://www.youtube.com/channel_switcher"
+    },
+    {
+     "title": "YouTube Studio",
+     "url": "https://studio.youtube.com/"
+    },
+    {
+     "title": "Your Channel",
+     "url": "https://www.youtube.com/channel/UCHAe4-VaCZrB2A5ZyRkhwYQ"
+    },
+    {
+     "title": "Brand Accounts",
+     "url": "https://myaccount.google.com/brandaccounts"
+    },
+    {
+     "title": "Handles & Channel URLs",
+     "url": "https://www.youtube.com/handle"
+    },
+    {
+     "title": "YouTube Thumbnail",
+     "url": "https://www.youtubethumbnaildownloader.com/"
+    },
+    {
+     "title": "Thumbnail Preview",
+     "url": "https://thumbnailpreview.com"
+    },
+    {
+     "title": "YouTube Trending",
+     "url": "https://www.youtube.com/feed/trending"
+    }
+   ]
+  },
+  {
+   "name": "Tools & Features",
+   "links": [
+    {
+     "title": "Hadith",
+     "url": "https://www.hadithbd.com/"
+    },
+    {
+     "title": "Get Verified on Google",
+     "url": "https://posts.google.com/claim/?mid=/g/11kq3_dxk5"
+    },
+    {
+     "title": "Shorts Maker",
+     "url": "https://www.opus.pro/"
+    },
+    {
+     "title": "MEME CAM",
+     "url": "https://www.memecam.io/"
+    },
+    {
+     "title": "Small SEO Tools",
+     "url": "https://smallseotools.com/"
+    },
+    {
+     "title": "Short URL",
+     "url": "https://rebrandly.com/"
+    },
+    {
+     "title": "Cutt.ly URL Shortener",
+     "url": "https://cutt.ly/"
+    },
+    {
+     "title": "TinyURL Shortener",
+     "url": "https://tinyurl.com/app/"
+    },
+    {
+     "title": "Officially Link Tree",
+     "url": "https://officially.com/"
+    },
+    {
+     "title": "Publish Hyperlinks",
+     "url": "https://pastelink.net/"
+    },
+    {
+     "title": "Google Developer",
+     "url": "https://developers.google.com/"
+    }
+   ]
+  },
+  {
+   "name": "The Best Text & Code Editors",
+   "links": [
+    {
+     "title": "Visual Studio Code",
+     "url": "https://code.visualstudio.com/download"
+    },
+    {
+     "title": "Docs for VS Code",
+     "url": "https://code.visualstudio.com/docs"
+    },
+    {
+     "title": "Notepad++",
+     "url": "https://notepad-plus-plus.org/"
+    },
+    {
+     "title": "Emmet Download",
+     "url": "https://emmet.io/download/"
+    },
+    {
+     "title": "Brackets",
+     "url": "https://brackets.io/"
+    },
+    {
+     "title": "Sublime Text",
+     "url": "https://www.sublimetext.com/"
+    },
+    {
+     "title": "GitKraken",
+     "url": "https://www.gitkraken.com/"
+    },
+    {
+     "title": "Version Control System",
+     "url": "https://git-scm.com/downloads"
+    },
+    {
+     "title": "Oh My Posh",
+     "url": "https://ohmyposh.dev/"
+    }
+   ]
+  },
+  {
+   "name": "Favicon Generator",
+   "links": [
+    {
+     "title": "Icons8 Download",
+     "url": "https://icons8.com/"
+    },
+    {
+     "title": "Flat Icon Download",
+     "url": "https://www.flaticon.com/"
+    },
+    {
+     "title": "Icon Finder",
+     "url": "https://www.iconfinder.com/"
+    },
+    {
+     "title": "Generate = favicon.io",
+     "url": "https://favicon.io/"
+    },
+    {
+     "title": "Check Favicon",
+     "url": "https://realfavicongenerator.net/"
+    }
+   ]
+  },
+  {
+   "name": "HTML Icons",
+   "links": [
+    {
+     "title": "Google Icons",
+     "url": "https://fonts.google.com/icons"
+    },
+    {
+     "title": "line Icons",
+     "url": "https://lineicons.com/"
+    },
+    {
+     "title": "Box Icons",
+     "url": "https://boxicons.com/"
+    },
+    {
+     "title": "Ion Icons",
+     "url": "https://ionicons.com/"
+    },
+    {
+     "title": "Futi Icons for the future",
+     "url": "https://futicons.com/"
+    },
+    {
+     "title": "Font Awesome ICONS",
+     "url": "https://fontawesome.com/search"
+    },
+    {
+     "title": "Font Awesome Versions",
+     "url": "https://fontawesome.com/versions"
+    },
+    {
+     "title": "Animated Icons",
+     "url": "https://lordicon.com/"
+    }
+   ]
+  },
+  {
+   "name": "Cross-Browser Compatibility",
+   "links": [
+    {
+     "title": "Normalize",
+     "url": "https://necolas.github.io/normalize.css/"
+    },
+    {
+     "title": "Modernizr",
+     "url": "https://modernizr.com/"
+    },
+    {
+     "title": "html5 shiv",
+     "url": "https://github.com/aFarkas/html5shiv"
+    },
+    {
+     "title": "respond.js",
+     "url": "https://github.com/scottjehl/Respond"
+    },
+    {
+     "title": "selectivizr",
+     "url": "http://selectivizr.com/"
+    }
+   ]
+  },
+  {
+   "name": "CSS Tools Collection",
+   "links": [
+    {
+     "title": "10015 CSS Tools",
+     "url": "https://10015.io/css-tools"
+    }
+   ]
+  },
+  {
+   "name": "Get started with Front-End Framework",
+   "links": [
+    {
+     "title": "Get Bootstrap",
+     "url": "https://getbootstrap.com"
+    },
+    {
+     "title": "Bootstrap Versions",
+     "url": "https://www.w3schools.com/bootstrap/bootstrap_ver.asp"
+    },
+    {
+     "title": "Bootstrap Examples",
+     "url": "https://bootstrapexamples.com/"
+    },
+    {
+     "title": "Tailwind CSS Components Library",
+     "url": "https://tailwindflex.com/"
+    },
+    {
+     "title": "UIkit",
+     "url": "https://getuikit.com/"
+    },
+    {
+     "title": "UIkit Download",
+     "url": "https://getuikit.com/download"
+    },
+    {
+     "title": "Tailwind",
+     "url": "https://tailwindcss.com/"
+    }
+   ]
+  },
+  {
+   "name": "CSS Preprocessors",
+   "links": [
+    {
+     "title": "SCSS",
+     "url": "https://sass-lang.com/"
+    },
+    {
+     "title": "LESS",
+     "url": "https://lesscss.org/"
+    }
+   ]
+  },
+  {
+   "name": "Task Runners and Build Tools",
+   "links": [
+    {
+     "title": "webPack",
+     "url": "https://webpack.js.org/"
+    },
+    {
+     "title": "Gulp",
+     "url": "https://gulpjs.com/"
+    }
+   ]
+  },
+  {
+   "name": "Frontend Frameworks and libraries",
+   "links": [
+    {
+     "title": "React",
+     "url": "https://react.dev/"
+    },
+    {
+     "title": "Angular",
+     "url": "https://angular.io/"
+    },
+    {
+     "title": "Vue",
+     "url": "https://vuejs.org/"
+    },
+    {
+     "title": "ionic framework",
+     "url": "https://ionicframework.com/"
+    },
+    {
+     "title": "useAnimations",
+     "url": "https://useanimations.com/#explore"
+    },
+    {
+     "title": "CDN JS",
+     "url": "https://cdnjs.com/"
+    },
+    {
+     "title": "ery",
+     "url": "https://ery.com/"
+    },
+    {
+     "title": "The jQuery Plugin Registry",
+     "url": "https://plugins.jquery.com/"
+    },
+    {
+     "title": "jQuery Download",
+     "url": "https://code.jquery.com/jquery-3.7.1.min.js"
+    },
+    {
+     "title": "jQueryUI Stable",
+     "url": "https://jqueryui.com/"
+    }
+   ]
+  },
+  {
+   "name": "CSS loaders & Spinners",
+   "links": [
+    {
+     "title": "CSS Loaders",
+     "url": "https://cssloaders.github.io/"
+    },
+    {
+     "title": "Loading",
+     "url": "https://loading.io/"
+    },
+    {
+     "title": "Loaders",
+     "url": "https://uiball.com/loaders/"
+    }
+   ]
+  },
+  {
+   "name": "SVG BACKGROUND GENERATOR",
+   "links": [
+    {
+     "title": "BGJar",
+     "url": "https://bgjar.com/"
+    },
+    {
+     "title": "Loading Backgrounds",
+     "url": "https://loading.io/background/"
+    },
+    {
+     "title": "Haikei App",
+     "url": "https://app.haikei.app/"
+    },
+    {
+     "title": "Alvaro Trigo Animated BG",
+     "url": "https://alvarotrigo.com/blog/animated-backgrounds-css/"
+    },
+    {
+     "title": "Get Waves",
+     "url": "https://getwaves.io/"
+    },
+    {
+     "title": "SVG Patterns & Backgrounds",
+     "url": "https://fffuel.co/"
+    },
+    {
+     "title": "CSS3 Patterns Gallery",
+     "url": "https://projects.verou.me/css3patterns/"
+    },
+    {
+     "title": "SVG Shapes",
+     "url": "https://shapes.framer.website/"
+    }
+   ]
+  },
+  {
+   "name": "Web Design Short Cut",
+   "links": [
+    {
+     "title": "UIverse Elements",
+     "url": "https://uiverse.io/"
+    },
+    {
+     "title": "Responsive Grid System",
+     "url": "http://www.responsivegridsystem.com/"
+    },
+    {
+     "title": "CSS Grid Generator",
+     "url": "https://cssgrid-generator.netlify.app/"
+    },
+    {
+     "title": "CSS Grid Generator ID",
+     "url": "https://cssgr.id/"
+    },
+    {
+     "title": "Typography Cheatsheet",
+     "url": "https://www.typewolf.com/cheatsheet"
+    },
+    {
+     "title": "CSSclip-Path Maker",
+     "url": "https://bennettfeely.com/clippy/"
+    },
+    {
+     "title": "Neumorphism",
+     "url": "https://neumorphism.io/"
+    },
+    {
+     "title": "Glassmorphism",
+     "url": "https://hype4.academy/tools/glassmorphism-generator"
+    },
+    {
+     "title": "CSS Gradient",
+     "url": "https://cssgradient.io/"
+    },
+    {
+     "title": "#CSS Buttons",
+     "url": "https://getcssscan.com/css-buttons-examples"
+    },
+    {
+     "title": "#CSS Shapes",
+     "url": "https://getcssscan.com/css-shapes"
+    },
+    {
+     "title": "#CSS Checkboxes",
+     "url": "https://getcssscan.com/css-checkboxes-examples"
+    },
+    {
+     "title": "#CSS Box Shadow",
+     "url": "https://getcssscan.com/css-box-shadow-examples"
+    }
+   ]
+  },
+  {
+   "name": "Custom Forms with No Server Code",
+   "links": [
+    {
+     "title": "Web3Forms",
+     "url": "https://web3forms.com/"
+    },
+    {
+     "title": "FormSubmit",
+     "url": "https://formsubmit.co/"
+    },
+    {
+     "title": "Custom FormsPree",
+     "url": "https://formspree.io/"
+    },
+    {
+     "title": "GetForm",
+     "url": "https://getform.io/"
+    },
+    {
+     "title": "Paperform",
+     "url": "https://smartforms.dev/"
+    },
+    {
+     "title": "SmartForms",
+     "url": "https://paperform.co/"
+    },
+    {
+     "title": "FormCarry",
+     "url": "https://formcarry.com/"
+    }
+   ]
+  },
+  {
+   "name": "Performance and Optimization Tools",
+   "links": [
+    {
+     "title": "lighthouse (Chrome DevTools)",
+     "url": "https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk"
+    },
+    {
+     "title": "GT Metrix",
+     "url": "https://gtmetrix.com/"
+    },
+    {
+     "title": "PingDom",
+     "url": "https://tools.pingdom.com/"
+    },
+    {
+     "title": "Mobile-Friendly",
+     "url": "https://search.google.com/test/mobile-friendly"
+    },
+    {
+     "title": "Google Insights",
+     "url": "https://developers.google.com/speed/pagespeed/insights/"
+    },
+    {
+     "title": "WebPageTest!",
+     "url": "https://www.webpagetest.org/"
+    }
+   ]
+  },
+  {
+   "name": "Fast & Efficient Image Compression",
+   "links": [
+    {
+     "title": "Squoosh",
+     "url": "https://squoosh.app/"
+    },
+    {
+     "title": "IMG Optimized",
+     "url": "https://tinypng.com/"
+    },
+    {
+     "title": "Image Compressor",
+     "url": "https://compressor.io/"
+    },
+    {
+     "title": "Image Compressor 2",
+     "url": "https://shortpixel.com/online-image-compression"
+    },
+    {
+     "title": "Image Resizer",
+     "url": "https://imageresizer.com/"
+    },
+    {
+     "title": "Image Resizer 2",
+     "url": "http://www.simpleimageresizer.com/"
+    }
+   ]
+  },
+  {
+   "name": "App & Browser Testing Made Easy",
+   "links": [
+    {
+     "title": "Responsive Device",
+     "url": "https://www.responsivedevice.com/"
+    },
+    {
+     "title": "Am I Responsive",
+     "url": "https://ui.dev/amiresponsive"
+    },
+    {
+     "title": "RESPONSIVE CHECKER",
+     "url": "https://responsivedesignchecker.com/"
+    }
+   ]
+  },
+  {
+   "name": "SEO Tools",
+   "links": [
+    {
+     "title": "Schema Markup Generator",
+     "url": "https://technicalseo.com/tools/schema-markup-generator/"
+    },
+    {
+     "title": "SEO Tools",
+     "url": "https://technicalseo.com/tools/"
+    }
+   ]
+  },
+  {
+   "name": "Setup Google Analytics",
+   "links": [
+    {
+     "title": "Google Analytics",
+     "url": "https://analytics.google.com/"
+    },
+    {
+     "title": "Create a Sitemap",
+     "url": "https://www.xml-sitemaps.com/"
+    },
+    {
+     "title": "Google Search Console",
+     "url": "https://search.google.com/search-console/welcome"
+    }
+   ]
+  },
+  {
+   "name": "Let's Publish your Website",
+   "links": [
+    {
+     "title": "GitHub",
+     "url": "https://github.com/"
+    },
+    {
+     "title": "FireBase",
+     "url": "https://firebase.google.com/products/hosting"
+    },
+    {
+     "title": "README.md",
+     "url": "https://readme.so/"
+    },
+    {
+     "title": "GitHub URL Shorten",
+     "url": "https://git.io/"
+    },
+    {
+     "title": "Netlify",
+     "url": "https://www.netlify.com/"
+    }
+   ]
+  },
+  {
+   "name": "Reusable Component",
+   "links": [
+    {
+     "title": "Google AI Studio",
+     "url": "https://aistudio.google.com/prompts/new_chat"
+    },
+    {
+     "title": "Dreamina : Expand",
+     "url": "https://dreamina.capcut.com/ai-tool/image-edit/"
+    },
+    {
+     "title": "All AI Pro is here",
+     "url": "https://lmarena.ai/?mode=direct"
+    },
+    {
+     "title": "Google",
+     "url": "https://www.google.com/"
+    },
+    {
+     "title": "YouTube",
+     "url": "https://www.youtube.com/"
+    },
+    {
+     "title": "Facebook",
+     "url": "https://www.facebook.com/"
+    },
+    {
+     "title": "Gemini",
+     "url": "https://gemini.google.com/"
+    },
+    {
+     "title": "Perplexity",
+     "url": "https://www.perplexity.ai/"
+    },
+    {
+     "title": "Chat GPT",
+     "url": "https://chat.openai.com/chat"
+    },
+    {
+     "title": "Claude AI",
+     "url": "https://claude.ai/new"
+    },
+    {
+     "title": "Claude Usage Tracker",
+     "url": "https://chromewebstore.google.com/detail/claude-usage-tracker/knemcdpkggnbhpoaaagmjiigenifejfo"
+    },
+    {
+     "title": "NotebookLM",
+     "url": "https://notebooklm.google.com/"
+    },
+    {
+     "title": "Translate",
+     "url": "https://translate.google.com/"
+    },
+    {
+     "title": "Gmail",
+     "url": "https://mail.google.com/mail/u/0/"
+    },
+    {
+     "title": "Google Drive",
+     "url": "https://drive.google.com/drive/my-drive"
+    },
+    {
+     "title": "Google Drive Download",
+     "url": "https://dl.google.com/drive-file-stream/GoogleDriveSetup.exe"
+    },
+    {
+     "title": "Google Meet",
+     "url": "https://meet.google.com/"
+    },
+    {
+     "title": "WhatsApp Web",
+     "url": "https://web.whatsapp.com/"
+    },
+    {
+     "title": "Telegram Web",
+     "url": "https://web.telegram.org/k/"
+    },
+    {
+     "title": "Grok",
+     "url": "https://grok.com/"
+    },
+    {
+     "title": "Dreamina",
+     "url": "https://dreamina.capcut.com/ai-tool/home/"
+    },
+    {
+     "title": "Ideogram",
+     "url": "https://ideogram.ai/t/my-images"
+    },
+    {
+     "title": "Leonardo",
+     "url": "https://app.leonardo.ai/image-generation"
+    },
+    {
+     "title": "Grok Imagine",
+     "url": "https://grok.com/imagine"
+    },
+    {
+     "title": "Piclumen",
+     "url": "https://www.piclumen.com/text-to-image/"
+    },
+    {
+     "title": "Deep Seek",
+     "url": "https://chat.deepseek.com/"
+    },
+    {
+     "title": "ub2unlock",
+     "url": "https://sub2unlock.io/"
+    },
+    {
+     "title": "A Link in Bio.",
+     "url": "https://bento.me/en/home"
+    },
+    {
+     "title": "Short URL 2",
+     "url": "https://www.shorturl.at/"
+    },
+    {
+     "title": "Open App Short URL",
+     "url": "https://openinapp.com/"
+    },
+    {
+     "title": "Stan Store Link-in-bio.",
+     "url": "https://www.stan.store/"
+    },
+    {
+     "title": "All-in-one Creator Store",
+     "url": "https://superprofile.bio/g"
+    },
+    {
+     "title": "Screen Sharing and Meetings",
+     "url": "https://deadsimplescreensharing.com/"
+    }
+   ]
+  },
+  {
+   "name": "National University",
+   "links": [
+    {
+     "title": "NU Notice",
+     "url": "https://www.nu.ac.bd/recent-news-notice.php"
+    },
+    {
+     "title": "Result.nu.ac.bd",
+     "url": "http://result.nu.ac.bd/"
+    },
+    {
+     "title": "Result.nu.ac.bd (IP)",
+     "url": "http://103.113.200.8/"
+    },
+    {
+     "title": "Result.nu.ac.bd/results_latest",
+     "url": "http://result.nu.ac.bd/results_latest/"
+    },
+    {
+     "title": "Results.nubd.info",
+     "url": "https://results.nubd.info/"
+    },
+    {
+     "title": "RESULTS ARCHIVE",
+     "url": "http://results.nu.ac.bd/"
+    },
+    {
+     "title": "ফ্রি জন্ম নিবন্ধন যাচাই",
+     "url": "https://dobfinder-ovi.sbs/ovi_dob_finder.php"
+    },
+    {
+     "title": "Citizenship Certificate",
+     "url": "https://panchagarh.pouroseba.gov.bd/verification/sonod/14660?sonod_name=Citizenship%20certificate&sonod_Id=7734985882304571"
+    },
+    {
+     "title": "H.S Economics Academy",
+     "url": "https://hseconomicsbd.com/department/honors-2nd-year"
+    }
+   ]
+  },
+  {
+   "name": "MEGA Downloads limitless",
+   "links": [
+    {
+     "title": "MegaBasterd",
+     "url": "https://github.com/tonikelope/megabasterd"
+    },
+    {
+     "title": "ProxyScrape",
+     "url": "https://proxyscrape.com/free-proxy-list"
+    }
+   ]
+  },
+  {
+   "name": "Temp Mail",
+   "links": [
+    {
+     "title": "Gmail Generator",
+     "url": "https://mailmeteor.com/tools/gmail-generator?email=arafatthewriter%40gmail.com"
+    },
+    {
+     "title": "Temp Mail",
+     "url": "https://temp-mail.org/en/"
+    },
+    {
+     "title": "EmailNaTor",
+     "url": "https://www.emailnator.com/"
+    },
+    {
+     "title": "MailGolem",
+     "url": "https://mailgolem.com/"
+    },
+    {
+     "title": "Moaktmail",
+     "url": "https://www.moakt.com/"
+    },
+    {
+     "title": "Mohmal",
+     "url": "https://www.mohmal.com/en"
+    },
+    {
+     "title": "10M Temp Mail",
+     "url": "https://10minutemail.net/"
+    },
+    {
+     "title": "10M Temp Mail 2",
+     "url": "https://10minutemail.com/"
+    },
+    {
+     "title": "Temp Mail 2",
+     "url": "https://mail.tm/en/"
+    },
+    {
+     "title": "EmailOnDeck",
+     "url": "https://www.emailondeck.com/"
+    }
+   ]
+  },
+  {
+   "name": "SOCIAL MEDIA TOOLS",
+   "links": [
+    {
+     "title": "NameCheckr",
+     "url": "https://www.namecheckr.com/"
+    },
+    {
+     "title": "Solo my Socials",
+     "url": "https://solo.to/arafatthemaster"
+    },
+    {
+     "title": "LinkTree for Elementor",
+     "url": "https://linktr.ee/ArafatTheMaster"
+    }
+   ]
+  },
+  {
+   "name": "Design Studio Quick links",
+   "links": [
+    {
+     "title": "Upload.EE",
+     "url": "https://www.upload.ee/"
+    },
+    {
+     "title": "FEX.NET",
+     "url": "https://fex.net/"
+    },
+    {
+     "title": "WorkUpload : Share & Send!",
+     "url": "https://workupload.com/"
+    },
+    {
+     "title": "Share Files: Privately & Secure",
+     "url": "https://toffeeshare.com/"
+    },
+    {
+     "title": "Create High-Quality Content",
+     "url": "https://rytr.me/"
+    }
+   ]
+  },
+  {
+   "name": "Music Studio",
+   "links": [
+    {
+     "title": "Wavacity Noice Remover",
+     "url": "https://wavacity.com/"
+    },
+    {
+     "title": "Increase and Decrease the Volume",
+     "url": "https://mp3cut.net/change-volume"
+    },
+    {
+     "title": "Chordify",
+     "url": "https://chordify.net/"
+    },
+    {
+     "title": "Acapella Extractor",
+     "url": "https://www.acapella-extractor.com/en/"
+    },
+    {
+     "title": "Vocal Remover",
+     "url": "https://vocalremover.org/"
+    }
+   ]
+  },
+  {
+   "name": "Web Development",
+   "links": [
+    {
+     "title": "W3 Spaces",
+     "url": "https://www.w3schools.com/spaces/"
+    },
+    {
+     "title": "Pro Free HOST",
+     "url": "https://profreehost.com/login/"
+    },
+    {
+     "title": "InfinityFree HOST",
+     "url": "https://www.infinityfree.com/"
+    },
+    {
+     "title": "PanTheon Featured",
+     "url": "https://pantheon.io/"
+    },
+    {
+     "title": "WordPress Theme Detector",
+     "url": "https://www.wpthemedetector.com/"
+    },
+    {
+     "title": "WordPress Download",
+     "url": "https://wordpress.org/latest.zip"
+    },
+    {
+     "title": "WordPress Themes",
+     "url": "https://wordpress.org/themes/"
+    },
+    {
+     "title": "WordPress Plugins",
+     "url": "https://wordpress.org/plugins/"
+    },
+    {
+     "title": "WordPress Codex",
+     "url": "https://codex.wordpress.org/"
+    },
+    {
+     "title": "WordPress Reference",
+     "url": "https://developer.wordpress.org/reference/"
+    }
+   ]
+  },
+  {
+   "name": "General Public license",
+   "links": [
+    {
+     "title": "ShineAds.in",
+     "url": "https://www.shineads.in/"
+    },
+    {
+     "title": "VirusTotal",
+     "url": "https://www.virustotal.com/gui/"
+    }
+   ]
+  },
+  {
+   "name": "Windows Setup from USB Pen Drive",
+   "links": [
+    {
+     "title": "PlayVideo",
+     "url": "https://arafatthemaster.github.io/creative.github.io/videos/Windows setup from USB Pen Drive.mp4"
+    },
+    {
+     "title": "Create Windows 10 Ins Media",
+     "url": "https://www.microsoft.com/en-us/software-download/windows10"
+    },
+    {
+     "title": "Create Windows 11 Ins Media",
+     "url": "https://www.microsoft.com/en-us/software-download/windows11"
+    },
+    {
+     "title": "Rufus Create Bootable USB Drives",
+     "url": "https://rufus.ie/en/"
+    },
+    {
+     "title": "Linux",
+     "url": "https://ubuntu.com/download/desktop"
+    }
+   ]
+  },
+  {
+   "name": "Softwers Installation",
+   "links": [
+    {
+     "title": "FileCR Assistant",
+     "url": "https://filecr.com/"
+    },
+    {
+     "title": "GetIntoPC",
+     "url": "https://getintopc.com/"
+    },
+    {
+     "title": "iGetIntoPC",
+     "url": "https://igetintopc.com/"
+    },
+    {
+     "title": "GetIntoCC",
+     "url": "https://getintopc.cc/"
+    },
+    {
+     "title": "Keyfla",
+     "url": "https://keyfla.me/windows"
+    },
+    {
+     "title": "KMSTools",
+     "url": "https://msfreemicrosoft.ru/index.php"
+    },
+    {
+     "title": "Ask4PC",
+     "url": "https://ask4pc.fit/"
+    },
+    {
+     "title": "4Download",
+     "url": "https://4download.net/"
+    },
+    {
+     "title": "Ninite",
+     "url": "https://ninite.com/"
+    },
+    {
+     "title": "Cracking CITY",
+     "url": "https://www.crackingcity.com/"
+    },
+    {
+     "title": "Cracking Patching",
+     "url": "https://crackingpatching.com/"
+    },
+    {
+     "title": "The Pirate Bay",
+     "url": "https://thepirate-bay.org/"
+    },
+    {
+     "title": "FTU Apps",
+     "url": "https://ftuapps.io/"
+    },
+    {
+     "title": "SoftProber",
+     "url": "https://softprober.com/"
+    },
+    {
+     "title": "Cyber Space",
+     "url": "https://cyberspace.world/"
+    },
+    {
+     "title": "Pro Design Tools",
+     "url": "https://prodesigntools.com/"
+    },
+    {
+     "title": "AMTEmu Universal",
+     "url": "https://official-amtemu.com/"
+    }
+   ]
+  },
+  {
+   "name": "Store Of Dev",
+   "links": [
+    {
+     "title": "FREE BiesBug",
+     "url": "https://freebiesbug.com/"
+    },
+    {
+     "title": "Nicepage",
+     "url": "https://nicepage.com/features"
+    },
+    {
+     "title": "HTML5 UP",
+     "url": "https://html5up.net/"
+    },
+    {
+     "title": "Theme Forest",
+     "url": "https://themeforest.net/"
+    }
+   ]
+  },
+  {
+   "name": "Web Browsers",
+   "links": [
+    {
+     "title": "Get Brave for Desktop",
+     "url": "https://brave.com/download/"
+    },
+    {
+     "title": "Get Firefox for Desktop",
+     "url": "https://www.mozilla.org/en-US/firefox/new/"
+    },
+    {
+     "title": "Google Chrome for Desktop",
+     "url": "https://www.google.com/chrome/"
+    }
+   ]
+  },
+  {
+   "name": "Best Screen Saver for Creators",
+   "links": [
+    {
+     "title": "FliQlo",
+     "url": "https://fliqlo.com/"
+    },
+    {
+     "title": "Wallpaper Flare",
+     "url": "https://www.wallpaperflare.com/"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Surface Desktop 2024",
+   "links": [
+    {
+     "title": "Theme",
+     "url": "https://drive.google.com/file/d/17gEJigmpuaW7rqN0AwzbLS-PA6gdGvug/view"
+    },
+    {
+     "title": "Rainmeter",
+     "url": "https://www.rainmeter.net/"
+    },
+    {
+     "title": "Wallpaper",
+     "url": "https://wallpapershome.com/download-wallpapers/android/microsoft-surface-duo-2-android-12l-microsoft-4k-24833.html"
+    },
+    {
+     "title": "Omnimo",
+     "url": "https://omnimo.info/"
+    },
+    {
+     "title": "Mac PC Theme 1",
+     "url": "https://store.steampowered.com/about/"
+    },
+    {
+     "title": "Mac PC Theme 2",
+     "url": "https://www.vinstartheme.com/mac-dock-for-windows/"
+    },
+    {
+     "title": "Windhawk",
+     "url": "https://windhawk.net/"
+    }
+   ]
+  },
+  {
+   "name": "Powerful Windows Software",
+   "links": [
+    {
+     "title": "Google Chrome Extensions",
+     "url": "https://chrome.google.com/webstore/category/extensions"
+    },
+    {
+     "title": "Avro Keyboard",
+     "url": "https://www.omicronlab.com/avro-keyboard.html"
+    },
+    {
+     "title": "Search Everything",
+     "url": "https://www.voidtools.com/"
+    },
+    {
+     "title": "LEXIS AUDIO EDITOR",
+     "url": "https://www.lexisaudioeditor.com/"
+    },
+    {
+     "title": "Force Delete,Move, & Rename",
+     "url": "https://filehippo.com/download_unlocker/"
+    },
+    {
+     "title": "Texter: Replace Abbreviations",
+     "url": "https://texter.en.softonic.com/"
+    },
+    {
+     "title": "Unchecking Unrelated Offers",
+     "url": "https://unchecky.com/"
+    },
+    {
+     "title": "Window into Tab",
+     "url": "http://qttabbar.wikidot.com/"
+    },
+    {
+     "title": "OBS Studio",
+     "url": "https://obsproject.com/"
+    },
+    {
+     "title": "ZOOM Meet",
+     "url": "https://zoom.us/download?os=win"
+    },
+    {
+     "title": "Display KEYSTROKES and MOUSE",
+     "url": "https://www.swordsoft.idv.tw/mousetrack/"
+    },
+    {
+     "title": "CapCut",
+     "url": "https://www.capcut.com/"
+    },
+    {
+     "title": "Daum PotPlayer",
+     "url": "http://potplayer.daum.net/"
+    },
+    {
+     "title": "lightShot",
+     "url": "https://app.prntscr.com/en/"
+    },
+    {
+     "title": "ivCAM WebCam",
+     "url": "https://www.e2esoft.com/ivcam/"
+    },
+    {
+     "title": "Remote Mouse",
+     "url": "https://www.remotemouse.net/"
+    },
+    {
+     "title": "PC PW Unlock",
+     "url": "https://www.hirensbootcd.org/"
+    },
+    {
+     "title": "Aman VPN",
+     "url": "https://www.amanvpn.com/"
+    },
+    {
+     "title": "Download with No Data loss or Stop",
+     "url": "https://www.airexplorer.net/en/download/"
+    }
+   ]
+  },
+  {
+   "name": "Usefull Apps",
+   "links": [
+    {
+     "title": "BlackHole",
+     "url": "https://sangwan5688.github.io/"
+    },
+    {
+     "title": "DooFlix APK",
+     "url": "https://www.dooflixapk.com/"
+    },
+    {
+     "title": "HD STREAMZ",
+     "url": "https://hdstreamz.tools/"
+    },
+    {
+     "title": "YouTube Vanced",
+     "url": "https://youtubevanced.com/"
+    }
+   ]
+  },
+  {
+   "name": "Automation",
+   "links": [
+    {
+     "title": "Chatfuel",
+     "url": "https://chatfuel.com/"
+    },
+    {
+     "title": "ManyChat 1K",
+     "url": "https://manychat.com/"
+    }
+   ]
+  },
+  {
+   "name": "Graphics Design",
+   "links": [
+    {
+     "title": "Canva",
+     "url": "https://www.canva.com/"
+    },
+    {
+     "title": "Get Affinity",
+     "url": "https://www.affinity.studio/get-affinity"
+    },
+    {
+     "title": "Download Affinity",
+     "url": "https://downloads.affinity.studio/Affinity%20x64.exe"
+    },
+    {
+     "title": "Photopea",
+     "url": "https://www.photopea.com/"
+    },
+    {
+     "title": "LunaPic",
+     "url": "https://www12.lunapic.com/editor/"
+    },
+    {
+     "title": "Figma",
+     "url": "https://www.figma.com/"
+    },
+    {
+     "title": "Figma Component Library",
+     "url": "https://www.figcomponents.com/"
+    },
+    {
+     "title": "kittl",
+     "url": "https://www.kittl.com/"
+    },
+    {
+     "title": "Polotno Studio",
+     "url": "https://studio.polotno.com/"
+    },
+    {
+     "title": "VistaCreate",
+     "url": "https://create.vista.com/"
+    },
+    {
+     "title": "PhotoRestore",
+     "url": "https://www.photorestore.io/restore"
+    },
+    {
+     "title": "Photo Filters",
+     "url": "https://palette.fm/color/filters"
+    },
+    {
+     "title": "Photoroom BG Remover",
+     "url": "https://www.photoroom.com/tools/background-remover"
+    },
+    {
+     "title": "Remove unwanted objects",
+     "url": "https://www.photoroom.com/tools/remove-object-from-photo"
+    }
+   ]
+  },
+  {
+   "name": "Adobe All Products",
+   "links": [
+    {
+     "title": "Adobe Express Beta",
+     "url": "https://new.express.adobe.com/"
+    },
+    {
+     "title": "Delete Adobe Account",
+     "url": "https://account.adobe.com/privacy"
+    },
+    {
+     "title": "Adobe Background Remover",
+     "url": "https://express.adobe.com/tools/remove-background"
+    },
+    {
+     "title": "Adobe Firefly",
+     "url": "https://firefly.adobe.com/upload/inpaint"
+    },
+    {
+     "title": "Animate Characters",
+     "url": "https://new.express.adobe.com/tools/animate-from-audio"
+    },
+    {
+     "title": "Adobe Camera RAW Filter",
+     "url": "https://helpx.adobe.com/camera-raw/kb/camera-raw-plug-in-installer.html"
+    },
+    {
+     "title": "RAW Photo Files",
+     "url": "https://www.signatureedits.com/free-raw-photos/"
+    }
+   ]
+  },
+  {
+   "name": "Adobe Illustrator",
+   "links": [
+    {
+     "title": "Adobe Illustrator Script",
+     "url": "https://illustratorscripts.com/"
+    },
+    {
+     "title": "Image Trace Advanced",
+     "url": "https://svgconverter.app/"
+    },
+    {
+     "title": "Pro Stocker",
+     "url": "https://prostocker.netlify.app/"
+    }
+   ]
+  },
+  {
+   "name": "Marketplace",
+   "links": [
+    {
+     "title": "Graphic Bangla",
+     "url": "https://graphicbangla.com/"
+    },
+    {
+     "title": "Shutterstock",
+     "url": "https://submit.shutterstock.com/dashboard"
+    },
+    {
+     "title": "fiverr",
+     "url": "https://www.fiverr.com/mighty_coder"
+    },
+    {
+     "title": "PeoplePerHour",
+     "url": "https://www.peopleperhour.com/"
+    },
+    {
+     "title": "Upwork",
+     "url": "https://www.upwork.com/"
+    },
+    {
+     "title": "Guru",
+     "url": "https://www.guru.com/"
+    },
+    {
+     "title": "kWork",
+     "url": "https://kwork.com/"
+    }
+   ]
+  },
+  {
+   "name": "Top 6 Free Graphic Design Resources",
+   "links": [
+    {
+     "title": "Pixlr",
+     "url": "https://pixlr.com"
+    },
+    {
+     "title": "Iconoir",
+     "url": "https://iconoir.com/"
+    },
+    {
+     "title": "Text Studio",
+     "url": "https://www.textstudio.com/"
+    },
+    {
+     "title": "Texture Labs",
+     "url": "https://texturelabs.org/"
+    },
+    {
+     "title": "Blue Vertigo",
+     "url": "https://www.bluevertigo.com.ar/"
+    },
+    {
+     "title": "Free Design File",
+     "url": "https://freedesignfile.com/"
+    },
+    {
+     "title": "Alienvalley",
+     "url": "https://alienvalley.com/"
+    },
+    {
+     "title": "Who Can Use",
+     "url": "https://www.whocanuse.com/"
+    },
+    {
+     "title": "unBLAST",
+     "url": "https://unblast.com/"
+    },
+    {
+     "title": "Mockup World",
+     "url": "https://www.mockupworld.co/"
+    },
+    {
+     "title": "Pacdora Dielines",
+     "url": "https://www.pacdora.com/dielines"
+    },
+    {
+     "title": "Top 100 Guides Of Famous Brands",
+     "url": "https://www.ebaqdesign.com/blog/style-guides"
+    }
+   ]
+  },
+  {
+   "name": "Apps for everything.",
+   "links": [
+    {
+     "title": "Remove Image Background",
+     "url": "https://www.remove.bg/"
+    },
+    {
+     "title": "Every Shortcut",
+     "url": "https://shortcuts.design/"
+    },
+    {
+     "title": "Quick Reference",
+     "url": "https://quickref.me/index.html"
+    },
+    {
+     "title": "Design Resources Tools",
+     "url": "https://designresourc.es/"
+    },
+    {
+     "title": "More Graphics",
+     "url": "https://more.graphics/"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft Office",
+   "links": [
+    {
+     "title": "Edit PDF Files",
+     "url": "https://www.sejda.com/pdf-editor"
+    },
+    {
+     "title": "PDF Editor Software & Online tools",
+     "url": "https://www.pdfgear.com/"
+    },
+    {
+     "title": "PDF HOST",
+     "url": "https://pdfhost.io/"
+    },
+    {
+     "title": "DocFly",
+     "url": "https://www.docfly.com/"
+    },
+    {
+     "title": "PDF to JPG",
+     "url": "https://pdftoimage.com/"
+    },
+    {
+     "title": "PNG to JPEG",
+     "url": "https://png2jpg.com/"
+    },
+    {
+     "title": "Combine PDF",
+     "url": "https://combinepdf.com/"
+    },
+    {
+     "title": "Reduce PDF File Size",
+     "url": "https://bigpdf.11zon.com/en/compress-pdf/reduce-pdf-file-size-free.php"
+    },
+    {
+     "title": "Your Tiny Files Problems",
+     "url": "https://tinywow.com/"
+    },
+    {
+     "title": "Unicode to Bijoy",
+     "url": "https://bijoyconverter.com/unicode-to-bijoy/"
+    },
+    {
+     "title": "Unicode to ANSI V1",
+     "url": "https://okkhor52.com/converter/UnicodeToANSIV1.html"
+    }
+   ]
+  },
+  {
+   "name": "Adobe Photoshop Tools",
+   "links": [
+    {
+     "title": "ResourceBoy",
+     "url": "https://resourceboy.com/"
+    },
+    {
+     "title": "Brushes King",
+     "url": "https://www.brushking.eu/"
+    },
+    {
+     "title": "myPhotoshopBrushes",
+     "url": "https://myphotoshopbrushes.com/"
+    },
+    {
+     "title": "Photoshop Brushes at Brusheezy",
+     "url": "https://www.brusheezy.com/"
+    },
+    {
+     "title": "FFFuel",
+     "url": "https://www.fffuel.co/"
+    },
+    {
+     "title": "All Free Download",
+     "url": "https://all-free-download.com/"
+    },
+    {
+     "title": "Mockup Template",
+     "url": "https://mockuptemplate.net/"
+    },
+    {
+     "title": "Pikbest",
+     "url": "https://pikbest.com/"
+    },
+    {
+     "title": "Elegantflyer",
+     "url": "https://www.elegantflyer.com/"
+    },
+    {
+     "title": "GIPHY - Be Animated",
+     "url": "https://giphy.com/"
+    }
+   ]
+  },
+  {
+   "name": "PNG",
+   "links": [
+    {
+     "title": "PNGWing",
+     "url": "https://www.pngwing.com/"
+    },
+    {
+     "title": "KINDPNG",
+     "url": "https://www.kindpng.com/"
+    },
+    {
+     "title": "StickPNG",
+     "url": "https://www.stickpng.com/"
+    },
+    {
+     "title": "CleanPNG",
+     "url": "https://www.cleanpng.com/"
+    },
+    {
+     "title": "PNG Tree",
+     "url": "https://pngtree.com/"
+    }
+   ]
+  },
+  {
+   "name": "Product Design Img Collection",
+   "links": [
+    {
+     "title": "VERO MODA",
+     "url": "https://www.veromoda.in/"
+    },
+    {
+     "title": "Evaly",
+     "url": "https://evaly.com.bd/"
+    },
+    {
+     "title": "Nike Shoe",
+     "url": "https://www.nike.com/"
+    },
+    {
+     "title": "Urban Shoe",
+     "url": "https://urbanshoebd.com/"
+    },
+    {
+     "title": "Fabrilife",
+     "url": "https://fabrilife.com/"
+    },
+    {
+     "title": "Lotto",
+     "url": "https://www.lotto.it/eng/"
+    },
+    {
+     "title": "Amazon",
+     "url": "https://www.amazon.com/"
+    }
+   ]
+  },
+  {
+   "name": "Web Design Color Palettes",
+   "links": [
+    {
+     "title": "Realtime Colors",
+     "url": "https://realtimecolors.com/"
+    },
+    {
+     "title": "Flat UI Colors Palettes",
+     "url": "https://flatuicolors.com/"
+    },
+    {
+     "title": "ColorHunt Palettes",
+     "url": "https://colorhunt.co/"
+    },
+    {
+     "title": "Adobe Color",
+     "url": "https://color.adobe.com/create/color-wheel"
+    },
+    {
+     "title": "Coolors",
+     "url": "https://coolors.co/"
+    },
+    {
+     "title": "ColorSpace",
+     "url": "https://mycolor.space/"
+    },
+    {
+     "title": "Complementary Color Picker",
+     "url": "https://giggster.com/guide/complementary-colors/"
+    },
+    {
+     "title": "Photo Color Extractor",
+     "url": "https://giggster.com/guide/color-extractor/"
+    }
+   ]
+  },
+  {
+   "name": "TEXT",
+   "links": [
+    {
+     "title": "Plagiarism Checker",
+     "url": "https://plagibot.com/"
+    },
+    {
+     "title": "English Verbs Tenses | Forms",
+     "url": "https://verb123.com/"
+    },
+    {
+     "title": "Parts of Speech",
+     "url": "https://rewordify.com/index.php"
+    },
+    {
+     "title": "CHANGE TEXT CASE",
+     "url": "https://smallseotools.com/uppercase-to-lowercase/"
+    },
+    {
+     "title": "BoldTextGenerator",
+     "url": "https://lingojam.com/BoldTextGenerator"
+    }
+   ]
+  },
+  {
+   "name": "Elevate Your Projects",
+   "links": [
+    {
+     "title": "Awesome Profile Picture",
+     "url": "https://pfpmaker.com/"
+    },
+    {
+     "title": "Awesome Title Generator",
+     "url": "https://www.title-generator.com/"
+    },
+    {
+     "title": "ImageSplitter",
+     "url": "https://postcron.com/image-splitter/editor/en/upload-image"
+    },
+    {
+     "title": "PineTools | Split-Image Horizon",
+     "url": "https://pinetools.com/split-image"
+    },
+    {
+     "title": "Img2Go",
+     "url": "https://www.img2go.com/"
+    }
+   ]
+  },
+  {
+   "name": "Bangla Fonts Typography",
+   "links": [
+    {
+     "title": "BanglaTypeFoundry",
+     "url": "https://banglatypefoundry.com/"
+    },
+    {
+     "title": "Codepotro Font",
+     "url": "https://codepotro.com/fonts/"
+    },
+    {
+     "title": "Font Bangla",
+     "url": "https://fontbangla.com/"
+    },
+    {
+     "title": "lipi Ghor",
+     "url": "https://lipighor.com/"
+    },
+    {
+     "title": "Font Bangla XYZ",
+     "url": "https://banglarfont.xyz/"
+    },
+    {
+     "title": "HM KHALID",
+     "url": "https://hmkhalid.com/resource/"
+    },
+    {
+     "title": "Okkhor52",
+     "url": "https://okkhor52.com/"
+    },
+    {
+     "title": "FontLipi",
+     "url": "https://fontlipi.com/"
+    },
+    {
+     "title": "Bengal Fonts",
+     "url": "https://www.bengalfonts.com/"
+    },
+    {
+     "title": "Bengali Fonts",
+     "url": "https://bengalifonts.net/"
+    },
+    {
+     "title": "FontBD",
+     "url": "https://fontbd.com/"
+    },
+    {
+     "title": "OmicronLab",
+     "url": "https://www.omicronlab.com/bangla-fonts.html"
+    }
+   ]
+  },
+  {
+   "name": "English Fonts Typography",
+   "links": [
+    {
+     "title": "MyFonts Finder",
+     "url": "https://www.myfonts.com/"
+    },
+    {
+     "title": "FFonts",
+     "url": "https://www.ffonts.net/"
+    },
+    {
+     "title": "BFonts",
+     "url": "https://befonts.com/"
+    },
+    {
+     "title": "GoogleFonts",
+     "url": "https://fonts.google.com/"
+    },
+    {
+     "title": "DaFont IO",
+     "url": "https://www.dafontfree.io/"
+    },
+    {
+     "title": "DaFont",
+     "url": "https://www.dafont.com/"
+    },
+    {
+     "title": "101Font",
+     "url": "https://www.1001freefonts.com/"
+    },
+    {
+     "title": "FontSquirrel",
+     "url": "https://www.fontsquirrel.com/"
+    },
+    {
+     "title": "CufonFonts",
+     "url": "https://www.cufonfonts.com/"
+    },
+    {
+     "title": "Fontain",
+     "url": "https://fontain.org/"
+    },
+    {
+     "title": "1001Fonts",
+     "url": "https://www.1001fonts.com/uni-sans-font.html"
+    },
+    {
+     "title": "Font Brief",
+     "url": "https://www.fontbrief.com/"
+    }
+   ]
+  },
+  {
+   "name": "IMAGES Online Tools",
+   "links": [
+    {
+     "title": "Social Post Maker.io",
+     "url": "https://socialimagemaker.io/"
+    },
+    {
+     "title": "Remove Background Online",
+     "url": "https://www.fococlipping.com/"
+    },
+    {
+     "title": "Remove Image Background 2",
+     "url": "https://www.slazzer.com/"
+    },
+    {
+     "title": "Magic Eraser Objects",
+     "url": "https://www.magiceraser.io/"
+    },
+    {
+     "title": "Pictures - Remove Objects",
+     "url": "https://cleanup.pictures/"
+    },
+    {
+     "title": "Better Quality for Images",
+     "url": "https://imglarger.com/"
+    },
+    {
+     "title": "Remove Watermark",
+     "url": "https://www.watermarkremover.io/upload"
+    },
+    {
+     "title": "Colorize B&W",
+     "url": "https://palette.fm/"
+    },
+    {
+     "title": "Make logos for free",
+     "url": "https://www.adobe.com/express/create/logo"
+    },
+    {
+     "title": "BRAND DESIGN",
+     "url": "https://www.visme.co/brand-design-tool/"
+    }
+   ]
+  },
+  {
+   "name": "Beautiful Free Stock Photos",
+   "links": [
+    {
+     "title": "Freepik",
+     "url": "https://www.freepik.com/"
+    },
+    {
+     "title": "Freepik Downloader",
+     "url": "https://fpdl.in/"
+    },
+    {
+     "title": "ShutterStock",
+     "url": "https://www.shutterstock.com/"
+    },
+    {
+     "title": "Stock Images Downloaders",
+     "url": "https://7xm.xyz/"
+    },
+    {
+     "title": "Pexels",
+     "url": "https://www.pexels.com/"
+    },
+    {
+     "title": "PixaBay",
+     "url": "https://pixabay.com/"
+    },
+    {
+     "title": "Free Nature Stock",
+     "url": "https://freenaturestock.com/"
+    },
+    {
+     "title": "Free Images",
+     "url": "https://www.freeimages.com/"
+    },
+    {
+     "title": "StockSnap",
+     "url": "https://stocksnap.io/"
+    },
+    {
+     "title": "Unsplash",
+     "url": "https://unsplash.com/"
+    },
+    {
+     "title": "iSorePublic",
+     "url": "https://isorepublic.com/"
+    },
+    {
+     "title": "FoodiesFeed",
+     "url": "https://www.foodiesfeed.com/"
+    },
+    {
+     "title": "GRATISOGRAPHY",
+     "url": "https://gratisography.com/"
+    },
+    {
+     "title": "Gift4Desiger",
+     "url": "https://gift4designer.net/"
+    },
+    {
+     "title": "kaboompics",
+     "url": "https://kaboompics.com"
+    },
+    {
+     "title": "BURST",
+     "url": "https://burst.shopify.com/"
+    },
+    {
+     "title": "BrandEPS",
+     "url": "https://brandeps.com/"
+    },
+    {
+     "title": "libreStock",
+     "url": "https://librestock.com/"
+    }
+   ]
+  },
+  {
+   "name": "Mockup Sites",
+   "links": [
+    {
+     "title": "Mockup Generator",
+     "url": "http://magicmockups.com/"
+    },
+    {
+     "title": "Dimmy Club",
+     "url": "https://dimmy.club/"
+    },
+    {
+     "title": "Design at Meta",
+     "url": "https://design.facebook.com/toolsandresources/devices/"
+    },
+    {
+     "title": "I make Mockups!",
+     "url": "https://mockups-design.com/"
+    },
+    {
+     "title": "Ready - Made Templates",
+     "url": "https://www.template.net/"
+    },
+    {
+     "title": "Heart-Melting Templates",
+     "url": "https://placeit.net/"
+    }
+   ]
+  },
+  {
+   "name": "Illustration Resources!",
+   "links": [
+    {
+     "title": "unDraw",
+     "url": "https://undraw.co/illustrations"
+    },
+    {
+     "title": "STORYset SVG&PNG",
+     "url": "https://storyset.com/"
+    },
+    {
+     "title": "ManyPixels",
+     "url": "https://www.manypixels.co/gallery"
+    },
+    {
+     "title": "IRA Design",
+     "url": "https://iradesign.io/illustrations"
+    },
+    {
+     "title": "Open Peeps",
+     "url": "https://www.openpeeps.com/"
+    },
+    {
+     "title": "DrawKit",
+     "url": "https://www.drawkit.com/"
+    },
+    {
+     "title": "Open Doodles",
+     "url": "https://www.opendoodles.com/"
+    },
+    {
+     "title": "Glaze",
+     "url": "https://www.glazestock.com/"
+    },
+    {
+     "title": "humaaans",
+     "url": "https://www.humaaans.com/"
+    },
+    {
+     "title": "Ouch! by icons8",
+     "url": "https://icons8.com/illustrations"
+    },
+    {
+     "title": "Skribbl",
+     "url": "https://weareskribbl.com/"
+    },
+    {
+     "title": "ABSTRACT 3D",
+     "url": "https://lostgeometry.xyz/"
+    },
+    {
+     "title": "lukasz adam",
+     "url": "https://lukaszadam.com/"
+    }
+   ]
+  },
+  {
+   "name": "Ultimate Toolkit for Editting",
+   "links": [
+    {
+     "title": "Create a Song",
+     "url": "https://suno.com/create"
+    },
+    {
+     "title": "Suno AI Song Download",
+     "url": "https://sunodownload.io/"
+    },
+    {
+     "title": "NILOYFLIX",
+     "url": "https://niloyflix.store/"
+    },
+    {
+     "title": "VOD Drive Update Link",
+     "url": "https://drive.google.com/drive/folders/1I2eS330sRW7qo2tt-TGonfuf2bV6M-Ed"
+    },
+    {
+     "title": "GOOGLE IMAGE",
+     "url": "https://www.google.com/imghp"
+    },
+    {
+     "title": "EYECANDY",
+     "url": "https://eyecannndy.com/"
+    },
+    {
+     "title": "Editing Inspiration Vault",
+     "url": "https://luis-alcantara.notion.site/Editing-Inspiration-Vault-41d0e9221a6d400ea236594084cf989c"
+    },
+    {
+     "title": "Clip Cafe",
+     "url": "https://clip.cafe/"
+    },
+    {
+     "title": "Art_Grid",
+     "url": "https://artgrid.io/clip/763662/house-burning-flames-fire"
+    },
+    {
+     "title": "Motion_Array",
+     "url": "https://motionarray.com/"
+    },
+    {
+     "title": "Speech MA",
+     "url": "https://speechma.com/"
+    },
+    {
+     "title": "Text to Speech (Unlimited)",
+     "url": "https://crikk.com/text-to-speech/bengali/"
+    }
+   ]
+  },
+  {
+   "name": "Converter",
+   "links": [
+    {
+     "title": "Video Converter Upto 1GB",
+     "url": "https://www.freeconvert.com/video-converter"
+    },
+    {
+     "title": "OGG to WAV Converter",
+     "url": "https://www.freeconvert.com/ogg-to-wav"
+    },
+    {
+     "title": "ACC to WAV Converter",
+     "url": "https://www.freeconvert.com/aac-to-wav"
+    },
+    {
+     "title": "OGG to MP4 Converter",
+     "url": "https://www.freeconvert.com/ogg-to-mp4"
+    },
+    {
+     "title": "Paper Animator",
+     "url": "https://paperanimator.com/"
+    },
+    {
+     "title": "Audio Enhancer",
+     "url": "https://podcast.adobe.com/enhance"
+    },
+    {
+     "title": "Audacity",
+     "url": "https://www.audacityteam.org/"
+    },
+    {
+     "title": "Audacity Download",
+     "url": "https://www.audacityteam.org/download/windows/"
+    },
+    {
+     "title": "BBC SOUND EFFECTS",
+     "url": "https://sound-effects.bbcrewind.co.uk/"
+    },
+    {
+     "title": "Artlist Royalty Free Music",
+     "url": "https://artlist.io/sfx"
+    },
+    {
+     "title": "Royalty Free Music",
+     "url": "https://royaltyfreemusiclibrary.com/"
+    },
+    {
+     "title": "Jason Pro Gumroad",
+     "url": "https://jasonproff.gumroad.com/"
+    },
+    {
+     "title": "Julian Bytes Gumroad",
+     "url": "https://julianbytes.gumroad.com/"
+    },
+    {
+     "title": "HEY GUMROAD",
+     "url": "https://gumroad.com/"
+    },
+    {
+     "title": "Meta Audio Library",
+     "url": "https://business.facebook.com/sound/collection"
+    },
+    {
+     "title": "YouTube Audio Library",
+     "url": "https://www.youtube.com/audiolibrary"
+    },
+    {
+     "title": "Epidemic Sound",
+     "url": "https://www.epidemicsound.com/"
+    },
+    {
+     "title": "Envato Elements",
+     "url": "https://elements.envato.com/"
+    },
+    {
+     "title": "VFX:FourEditors",
+     "url": "https://foureditors.com/"
+    }
+   ]
+  },
+  {
+   "name": "Get Unlimited Stock Footage",
+   "links": [
+    {
+     "title": "SHARE[Ae] Plugins/Template",
+     "url": "https://shareae.com/"
+    },
+    {
+     "title": "SFX PACKS",
+     "url": "https://www.prosoundeffects.com/"
+    },
+    {
+     "title": "LUTs PACKS",
+     "url": "https://freshluts.com/"
+    },
+    {
+     "title": "Jitter For ANIMATIONS",
+     "url": "https://jitter.video/"
+    },
+    {
+     "title": "EVERYTHING",
+     "url": "https://vfxdownload.net/"
+    },
+    {
+     "title": "Myinstants Sound Effects",
+     "url": "https://www.myinstants.com/en/index/us/"
+    },
+    {
+     "title": "Royalty Sound Effects",
+     "url": "https://www.zapsplat.com/"
+    },
+    {
+     "title": "Mexemy",
+     "url": "https://mexemy.com/courses/video-editing-b2/"
+    },
+    {
+     "title": "Mexemy Facebook",
+     "url": "https://www.facebook.com/groups/mexemy.videoeditor"
+    },
+    {
+     "title": "Discord",
+     "url": "https://discord.com/channels/@me"
+    },
+    {
+     "title": "Voice of Dhaka Material",
+     "url": "https://drive.google.com/drive/u/0/mobile/folders/1I2eS330sRW7qo2tt-TGonfuf2bV6M-Ed?usp=sharing"
+    },
+    {
+     "title": "Aspect-Ratio",
+     "url": "https://vashivisuals.com/3k-4k-5k-6k-aspect-ratio-free-templates-premiere-and-after-effects/"
+    },
+    {
+     "title": "Motion Elements",
+     "url": "https://www.motionelements.com/"
+    },
+    {
+     "title": "ElevenLabs Voice AI",
+     "url": "https://elevenlabs.io/"
+    },
+    {
+     "title": "Compress any Video",
+     "url": "https://compresso.codeforreal.com/"
+    },
+    {
+     "title": "HandBrake",
+     "url": "https://handbrake.fr/"
+    },
+    {
+     "title": "Digital Product BD",
+     "url": "https://digitalproductsbd.com/"
+    }
+   ]
+  },
+  {
+   "name": "After Effects PLUG-IG",
+   "links": [
+    {
+     "title": "AE Scripts",
+     "url": "https://aescripts.com/"
+    },
+    {
+     "title": "FX Console",
+     "url": "https://www.videocopilot.net/blog/2018/05/fx-console-updated-to-v1-0-3/"
+    },
+    {
+     "title": "Saber",
+     "url": "https://www.videocopilot.net/blog/2016/03/new-plug-in-saber-now-available-100-free/"
+    },
+    {
+     "title": "Boris FX Sapphire",
+     "url": "https://getintopc.com/softwares/video-editing/boris-fx-sapphire-plug-ins-for-after-effects-2024-free-download/"
+    },
+    {
+     "title": "AtomX Gal Toolkit for Premiere Pro",
+     "url": "https://intro-hd.net/atomx-gal-toolkit-for-premiere-pro-v3-1/"
+    },
+    {
+     "title": "Deep Glow v1.6.0",
+     "url": "https://intro-hd.net/aescriprs-deep-glow-v1-5-7-win/"
+    },
+    {
+     "title": "Flow v1.5.2",
+     "url": "https://intro-hd.net/aescripts-flow-v1-5-2/"
+    },
+    {
+     "title": "GEOlayers 3 V1.7.0",
+     "url": "https://intro-hd.net/geolayers-3-for-after-effects-win-mac/"
+    },
+    {
+     "title": "MisterHorse Premiere Composer",
+     "url": "https://misterhorse.com/premiere-composer"
+    }
+   ]
+  },
+  {
+   "name": "Free Plugins",
+   "links": [
+    {
+     "title": "SoundQ : Pro Sound Effects",
+     "url": "https://www.prosoundeffects.com/soundq"
+    },
+    {
+     "title": "YouTube Chapters",
+     "url": "https://exchange.adobe.com/apps/cc/108494/youtube-chapters"
+    },
+    {
+     "title": "AEJuice Free Plugins",
+     "url": "https://aejuice.com/free-plugins/"
+    },
+    {
+     "title": "Jarle’s Premiere Pro Presets 4.0",
+     "url": "https://premierepro.net/jarles-premiere-pro-presets-version-4/"
+    },
+    {
+     "title": "Film Impact Plugins",
+     "url": "https://www.filmimpact.com/get-free-access/"
+    },
+    {
+     "title": "Studio Plugins",
+     "url": "https://studioplugins.net/"
+    }
+   ]
+  },
+  {
+   "name": "Unlimited Creative Assets",
+   "links": [
+    {
+     "title": "AE download",
+     "url": "https://aedownload.com/"
+    },
+    {
+     "title": "AE download 2",
+     "url": "https://vfxdownload.net/"
+    },
+    {
+     "title": "Indieground Textures",
+     "url": "https://indieground.net/shop-category/freebies/"
+    }
+   ]
+  },
+  {
+   "name": "All Bundle Lifetime",
+   "links": [
+    {
+     "title": "INTRO HD",
+     "url": "https://intro-hd.net/"
+    },
+    {
+     "title": "PSDly",
+     "url": "https://www.psdly.to/premiere-pro"
+    },
+    {
+     "title": "Download Pirate",
+     "url": "https://www.downloadpirate.com/"
+    },
+    {
+     "title": "Preset & Plugins",
+     "url": "https://gumroad.com/"
+    }
+   ]
+  },
+  {
+   "name": "Adobe Master Collection",
+   "links": [
+    {
+     "title": "odysee",
+     "url": "https://odysee.com/"
+    },
+    {
+     "title": "odysee Tutorial",
+     "url": "https://odysee.com/adobe-master-collection-free:c"
+    },
+    {
+     "title": "Deluge",
+     "url": "https://deluge-torrent.org/"
+    },
+    {
+     "title": "uBlock Origin",
+     "url": "https://ublockorigin.com/"
+    },
+    {
+     "title": "Adobe Master Collection 20",
+     "url": "https://w14.monkrus.ws/2021/11/adobe-master-collection-2020-rus-eng-v12.html"
+    },
+    {
+     "title": "Adobe Master Collection 21",
+     "url": "https://w14.monkrus.ws/2022/10/adobe-master-collection-2021-rus-eng-v12.html"
+    },
+    {
+     "title": "Adobe Master Collection 22",
+     "url": "https://w14.monkrus.ws/2023/10/adobe-master-collection-2022-rus-eng-v13.html"
+    },
+    {
+     "title": "Adobe Master Collection 23",
+     "url": "https://w14.monkrus.ws/2023/10/adobe-master-collection-2023-rus-eng-v10.html"
+    },
+    {
+     "title": "Adobe Master Collection 24",
+     "url": "https://w14.monkrus.ws/2024/07/adobe-master-collection-2024-rus-eng-v7.html"
+    },
+    {
+     "title": "qBittorrent Download",
+     "url": "https://www.qbittorrent.org/download"
+    }
+   ]
+  },
+  {
+   "name": "Premium Adobe All Products",
+   "links": [
+    {
+     "title": "Adobe Creative Cloud",
+     "url": "https://creativecloud.adobe.com/apps/download/creative-cloud"
+    },
+    {
+     "title": "Creative Cloud Direct",
+     "url": "https://ffc-static-cdn.oobesaas.adobe.com/wam/win/Creative_Cloud_Set-Up.exe"
+    },
+    {
+     "title": "Keyboard Shortcuts in Premiere Pro",
+     "url": "https://helpx.adobe.com/premiere-pro/using/keyboard-shortcuts.html"
+    }
+   ]
+  },
+  {
+   "name": "Royalty Free Stock Videos",
+   "links": [
+    {
+     "title": "MotionBro",
+     "url": "https://motionbro.com/"
+    },
+    {
+     "title": "VIDEVO",
+     "url": "https://www.videvo.net/"
+    },
+    {
+     "title": "Mixkit Video",
+     "url": "https://mixkit.co/"
+    },
+    {
+     "title": "Mazwai",
+     "url": "https://mazwai.com/"
+    },
+    {
+     "title": "Vecteezy",
+     "url": "https://www.vecteezy.com/"
+    },
+    {
+     "title": "Videezy",
+     "url": "https://www.videezy.com/"
+    },
+    {
+     "title": "COVERR",
+     "url": "https://coverr.co/"
+    },
+    {
+     "title": "Drone Footage",
+     "url": "https://dronestock.com/"
+    },
+    {
+     "title": "Custom Video Effects for Creators",
+     "url": "https://videoeffects.com/"
+    }
+   ]
+  },
+  {
+   "name": "Royalty Free Music",
+   "links": [
+    {
+     "title": "Pixabay Music",
+     "url": "https://pixabay.com/music/"
+    },
+    {
+     "title": "Bensound",
+     "url": "https://www.bensound.com/"
+    },
+    {
+     "title": "Enovo Music",
+     "url": "https://www.enovomusic.com/"
+    },
+    {
+     "title": "HOOK MUSIC",
+     "url": "https://www.hooksounds.com/"
+    },
+    {
+     "title": "Motion Array",
+     "url": "https://motionarray.com/browse/royalty-free-music/"
+    },
+    {
+     "title": "FMA",
+     "url": "https://freemusicarchive.org/"
+    },
+    {
+     "title": "NCS",
+     "url": "https://ncs.io/"
+    },
+    {
+     "title": "Mixkit Music",
+     "url": "https://mixkit.co/free-stock-music/"
+    },
+    {
+     "title": "FREE PD",
+     "url": "https://freepd.com/"
+    }
+   ]
+  },
+  {
+   "name": "Royalty Free SOUND EFFECT",
+   "links": [
+    {
+     "title": "SoundEffects+",
+     "url": "https://www.soundeffectsplus.com/"
+    },
+    {
+     "title": "Pixabay Sound Effects",
+     "url": "https://pixabay.com/sound-effects/"
+    },
+    {
+     "title": "FREE SFX",
+     "url": "https://freesfx.co.uk/"
+    },
+    {
+     "title": "Free Sound",
+     "url": "https://freesound.org/browse/"
+    },
+    {
+     "title": "Game Sounds",
+     "url": "https://gamesounds.xyz/"
+    }
+   ]
+  },
+  {
+   "name": "Script & Screenplay Ideas",
+   "links": [
+    {
+     "title": "Medium",
+     "url": "https://medium.com/"
+    },
+    {
+     "title": "Hub Pages",
+     "url": "https://discover.hubpages.com/"
+    },
+    {
+     "title": "BEAMSTART",
+     "url": "https://beamstart.com/"
+    },
+    {
+     "title": "The Guardian",
+     "url": "https://www.theguardian.com/"
+    },
+    {
+     "title": "Bangla Insider",
+     "url": "https://www.banglainsider.com/"
+    },
+    {
+     "title": "B B C",
+     "url": "https://www.bbc.com/"
+    },
+    {
+     "title": "Wikipedia The Encyclopedia",
+     "url": "https://www.wikipedia.org/"
+    },
+    {
+     "title": "Bigyan",
+     "url": "https://bigyan.org.in/"
+    },
+    {
+     "title": "LinkedIn Article",
+     "url": "https://www.linkedin.com/"
+    }
+   ]
+  },
+  {
+   "name": "Inspiration & Documentary",
+   "links": [
+    {
+     "title": "Vox",
+     "url": "https://www.youtube.com/@Vox"
+    },
+    {
+     "title": "MagnatesMedia",
+     "url": "https://www.youtube.com/c/MagnatesMedia"
+    },
+    {
+     "title": "Ali Abdaal",
+     "url": "https://www.youtube.com/@aliabdaal"
+    },
+    {
+     "title": "VOICE OF DHAKA",
+     "url": "https://www.youtube.com/@VoiceofDhaka"
+    },
+    {
+     "title": "James Jani",
+     "url": "https://www.youtube.com/@JamesJani/"
+    },
+    {
+     "title": "Johnny Harris",
+     "url": "https://www.youtube.com/@johnnyharris"
+    },
+    {
+     "title": "LEMMiNO",
+     "url": "https://www.youtube.com/@LEMMiNO"
+    },
+    {
+     "title": "Dhruv Rathee",
+     "url": "https://www.youtube.com/@dhruvrathee"
+    },
+    {
+     "title": "The Deshbhakt",
+     "url": "https://www.youtube.com/@thedeshbhakt"
+    },
+    {
+     "title": "Baseera",
+     "url": "https://www.youtube.com/@BaseeraMedia"
+    },
+    {
+     "title": "Nasir Tamzid Official",
+     "url": "https://www.youtube.com/@nasirtamzidofficial1880"
+    },
+    {
+     "title": "Ki Keno Kivabe",
+     "url": "https://youtu.be/csGFSTFU2e4?si=oXoYr0E2yS8vudrC"
+    },
+    {
+     "title": "ADYOPANTO",
+     "url": "https://www.youtube.com/@ADYOPANTO"
+    },
+    {
+     "title": "তথ্যচিত্র",
+     "url": "https://www.youtube.com/@Totthocitro"
+    },
+    {
+     "title": "প্রহেলিকা",
+     "url": "https://www.youtube.com/@Prohelika"
+    },
+    {
+     "title": "ADVUT 10",
+     "url": "https://www.youtube.com/@ADVUT10"
+    },
+    {
+     "title": "Matt Loui",
+     "url": "https://www.youtube.com/@MattLoui/playlists"
+    },
+    {
+     "title": "Mapal",
+     "url": "https://www.youtube.com/@mapal"
+    },
+    {
+     "title": "Premiere Basics",
+     "url": "https://www.youtube.com/@PremiereBasics"
+    },
+    {
+     "title": "Justin Odisho",
+     "url": "https://www.youtube.com/@JustinOdisho"
+    },
+    {
+     "title": "Cinecom.net",
+     "url": "https://www.youtube.com/@CinecomCrew"
+    },
+    {
+     "title": "Premiere Gal",
+     "url": "https://www.youtube.com/@PremiereGal"
+    },
+    {
+     "title": "GFXMentor",
+     "url": "https://www.youtube.com/@GFXMentor"
+    },
+    {
+     "title": "Billi 4 You",
+     "url": "https://www.youtube.com/@Billi4You"
+    },
+    {
+     "title": "TENx Umesh",
+     "url": "https://www.youtube.com/@TENxUmesh"
+    },
+    {
+     "title": "Adobe in a Minute",
+     "url": "https://www.youtube.com/@Adobeinaminute"
+    },
+    {
+     "title": "British Pathé",
+     "url": "https://www.youtube.com/@britishpathe"
+    },
+    {
+     "title": "BuzzFeed Unsolved Network",
+     "url": "https://www.youtube.com/@BuzzFeedUnsolvedNetwork/playlists"
+    }
+   ]
+  },
+  {
+   "name": "Email Marketing",
+   "links": [
+    {
+     "title": "Klaviyo",
+     "url": "https://www.klaviyo.com/"
+    },
+    {
+     "title": "Mailchimp",
+     "url": "https://mailchimp.com/"
+    },
+    {
+     "title": "CSS Inliner Resources",
+     "url": "https://templates.mailchimp.com/resources/inline-css/"
+    },
+    {
+     "title": "CSS Inliner Resources 2",
+     "url": "https://www.campaignmonitor.com/resources/tools/css-inliner/"
+    }
+   ]
+  },
+  {
+   "name": "Create Email Signature Tools",
+   "links": [
+    {
+     "title": "Create EMAIL SIGNATURE",
+     "url": "https://signaturehound.com/"
+    },
+    {
+     "title": "Gimmio EMAIL SIGNATURE",
+     "url": "https://gimm.io/en_US/email-signature-generator"
+    },
+    {
+     "title": "Email Signature Templates",
+     "url": "https://blog.gimm.io/email-signature-templates/"
+    },
+    {
+     "title": "Social Media Icons for eSignatures",
+     "url": "https://blog.gimm.io/social-media-icons-for-email-signatures/"
+    }
+   ]
+  },
+  {
+   "name": "Place Images & Host",
+   "links": [
+    {
+     "title": "Better Placeholder IMG",
+     "url": "https://placehold.co/"
+    },
+    {
+     "title": "Host Your Images [ Direct Link ]",
+     "url": "https://postimages.org/"
+    },
+    {
+     "title": "Host Your Images on ImgBB",
+     "url": "https://imgbb.com/"
+    },
+    {
+     "title": "Crop a Circle in image",
+     "url": "https://crop-circle.imageonline.co/"
+    },
+    {
+     "title": "Minify HTML & Beautify",
+     "url": "https://codebeautify.org/minify-html"
+    },
+    {
+     "title": "The Ultimate Guide to CSS",
+     "url": "https://www.campaignmonitor.com/css/"
+    },
+    {
+     "title": "Startup Checkr Tools",
+     "url": "https://www.startupcheckr.com/"
+    },
+    {
+     "title": "Digital Marketing Tools",
+     "url": "https://toolsalad.com/"
+    },
+    {
+     "title": "Email Client CSS Support",
+     "url": "https://templates.mailchimp.com/resources/email-client-css-support/"
+    },
+    {
+     "title": "Campaign Monitor",
+     "url": "https://www.campaignmonitor.com/"
+    },
+    {
+     "title": "Test Your Emails before Sending!",
+     "url": "https://putsmail.com/"
+    }
+   ]
+  },
+  {
+   "name": "Email Frameworks",
+   "links": [
+    {
+     "title": "MJML",
+     "url": "https://mjml.io/"
+    },
+    {
+     "title": "Foundation for Emails 2",
+     "url": "https://get.foundation/emails.html"
+    },
+    {
+     "title": "Maizzle",
+     "url": "https://maizzle.com/"
+    },
+    {
+     "title": "Bojler",
+     "url": "https://bojler.slicejack.com/"
+    },
+    {
+     "title": "Cerberus",
+     "url": "https://www.cerberusemail.com/"
+    },
+    {
+     "title": "Acorn Email Framework",
+     "url": "https://docs.thememountain.com/acorn/"
+    },
+    {
+     "title": "Inkcite",
+     "url": "http://www.inkcite.com/"
+    },
+    {
+     "title": "Heml",
+     "url": "https://heml.io/"
+    },
+    {
+     "title": "MUI Framework",
+     "url": "https://www.muicss.com/docs/v1/email/boilerplate-html"
+    },
+    {
+     "title": "Email Framework",
+     "url": "https://emailframe.work/"
+    },
+    {
+     "title": "AMP Email",
+     "url": "https://amp.dev/about/email"
+    },
+    {
+     "title": "mailwind Use Tailwind",
+     "url": "https://github.com/soheilpro/mailwind"
+    },
+    {
+     "title": "Kilogram",
+     "url": "https://github.com/dudeonthehorse/kilogram"
+    },
+    {
+     "title": "Antwort",
+     "url": "https://internations.github.io/antwort/"
+    },
+    {
+     "title": "Zenith Framework",
+     "url": "https://github.com/Omgitsonlyalex/ZenithFramework"
+    },
+    {
+     "title": "Pine Email Framework",
+     "url": "https://docs.thememountain.com/pine/"
+    }
+   ]
+  },
+  {
+   "name": "Enatertaiment",
+   "links": [
+    {
+     "title": "Soap2day : Watch Online",
+     "url": "https://soap2dayhd.net/"
+    },
+    {
+     "title": "LIVE TV",
+     "url": "http://172.31.100.110/"
+    },
+    {
+     "title": "MLWBD",
+     "url": "https://freefunz.site/"
+    },
+    {
+     "title": "MLSBD",
+     "url": "https://mlsbd.co/"
+    },
+    {
+     "title": "CINEDOZE.TV",
+     "url": "https://cinedoze.tv/"
+    },
+    {
+     "title": "MovieNestBD",
+     "url": "https://movienestbd.page/"
+    },
+    {
+     "title": "MOVIETP",
+     "url": "https://movietp.com/"
+    },
+    {
+     "title": "YTX",
+     "url": "https://yts.mx/"
+    },
+    {
+     "title": "HDHUB4U",
+     "url": "https://hdhub4u.spa/"
+    },
+    {
+     "title": "mkvCinemas",
+     "url": "https://mkvcinemas.phd/"
+    },
+    {
+     "title": "MoviesMOD",
+     "url": "https://modlist.in/"
+    },
+    {
+     "title": "MoviesLinkBD",
+     "url": "https://movielinkbd.baby/"
+    },
+    {
+     "title": "SouthFreak",
+     "url": "https://southfreak.lol/"
+    },
+    {
+     "title": "NetFlim",
+     "url": "https://netfilmapp.pics/home"
+    },
+    {
+     "title": "1337x",
+     "url": "https://www.1337x.tw/"
+    },
+    {
+     "title": "Movie Dokan",
+     "url": "https://moviedokan.buzz/"
+    },
+    {
+     "title": "Nagordola",
+     "url": "http://nagordola.com.bd/"
+    },
+    {
+     "title": "Mkvking.com",
+     "url": "https://mkvking.com/"
+    },
+    {
+     "title": "Movies Yug",
+     "url": "https://www.moviesyug.net/"
+    },
+    {
+     "title": "Movies Pur",
+     "url": "https://moviespur.info/"
+    },
+    {
+     "title": "Apple Music Downloader Mp3",
+     "url": "https://aaplmusicdownloader.com/"
+    },
+    {
+     "title": "Ghantalele 360kbps",
+     "url": "https://ghantalele.com/"
+    },
+    {
+     "title": "MP3 Quack",
+     "url": "https://mp3quack.io/"
+    },
+    {
+     "title": "Bhoot.COM",
+     "url": "https://episodebd.com/categorylist/4821/new2old/1.html"
+    },
+    {
+     "title": "SubtitlesCat",
+     "url": "https://www.subtitlecat.com/"
+    },
+    {
+     "title": "Subtitles",
+     "url": "https://subscene.best/"
+    }
+   ]
+  },
+  {
+   "name": "Streaming Online",
+   "links": [
+    {
+     "title": "animension",
+     "url": "https://animension.to/"
+    },
+    {
+     "title": "Naruto",
+     "url": "https://animension.to/1513658971"
+    },
+    {
+     "title": "Naruto Shippuden",
+     "url": "https://animension.to/1503104453"
+    },
+    {
+     "title": "Amazon miniTV",
+     "url": "https://www.amazon.in/minitv"
+    },
+    {
+     "title": "TVC Play",
+     "url": "https://tvfplay.com/"
+    }
+   ]
+  },
+  {
+   "name": "Router Login",
+   "links": [
+    {
+     "title": "D-Link",
+     "url": "http://192.168.0.1/"
+    },
+    {
+     "title": "Tenda",
+     "url": "http://192.168.0.1/index.html"
+    },
+    {
+     "title": "TP-link",
+     "url": "http://192.168.1.1/"
+    },
+    {
+     "title": "Internet Speed Test",
+     "url": "https://fast.com/"
+    }
+   ]
+  },
+  {
+   "name": "Clash of Clans",
+   "links": [
+    {
+     "title": "SUPERCELL STORE",
+     "url": "https://store.supercell.com/clashofclans"
+    },
+    {
+     "title": "EVENT SUPERCELL",
+     "url": "https://event.supercell.com/clashofclans/en"
+    },
+    {
+     "title": "Clash Ninja",
+     "url": "https://www.clash.ninja/"
+    }
+   ]
+  },
+  {
+   "name": "YouTube Channels",
+   "links": [
+    {
+     "title": "Akmal Hussain",
+     "url": "https://www.youtube.com/@economicscenterbyakmalhuss2779"
+    },
+    {
+     "title": "Akmal Hussain Playlists",
+     "url": "https://www.youtube.com/channel/UCGBlqeok8usB7VOyOr0G_JQ/playlists"
+    }
+   ]
+  },
+  {
+   "name": "1st year Economics (Honours)",
+   "links": [
+    {
+     "title": "Mathematical",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjG_h0p6dTgyBGu5YWk4UcPV"
+    },
+    {
+     "title": "Basic Statistics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjHzMdRhviVNMbcn8EWznJcG"
+    },
+    {
+     "title": "Macro Economics",
+     "url": "https://www.youtube.com/watch?v=fW6SAx8gm14&list=PL84_c3X9rCjFRYFUpCUGVuqYw2XyQ2KNz&ab_channel=EconomicsCenterbyAkmalHussainMaliha"
+    },
+    {
+     "title": "Micro Economics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjGO0oLSC-PZdMFYZptO4dcj"
+    }
+   ]
+  },
+  {
+   "name": "2nd year Economics (Honours)",
+   "links": [
+    {
+     "title": "Mathematical",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjFBK7GWaXokqgbDneUQ-LAW"
+    },
+    {
+     "title": "Micro Economics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjHDSFKBwHSj9QNDvwgFA44x"
+    }
+   ]
+  },
+  {
+   "name": "3rd year Economics (Honours)",
+   "links": [
+    {
+     "title": "Statistics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjF5HFpFKLZJBRrKbYgNkJVq"
+    },
+    {
+     "title": "Macro Economics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjG8wY-xz0uCvj8PCnLkLZeb"
+    },
+    {
+     "title": "International Economics 1",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjHhNv7ScodgGMywSPPKcC5C"
+    }
+   ]
+  },
+  {
+   "name": "4th year Economics (Honours)",
+   "links": [
+    {
+     "title": "Money, Banking and Finance",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjG91_yT5-_XxqFZ4_-fbU5w"
+    },
+    {
+     "title": "International Economics 2",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjHlqpl3lGP5ep8TS8Qn4inh"
+    },
+    {
+     "title": "Industrial Economics",
+     "url": "https://www.youtube.com/playlist?list=PLKpwZP-V6gEVMPyWgkHTZ5dFvFpywot2i"
+    }
+   ]
+  },
+  {
+   "name": "Masters (Pre) Year Economics",
+   "links": [
+    {
+     "title": "Mathematical",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjFBK7GWaXokqgbDneUQ-LAW"
+    },
+    {
+     "title": "Basic Statistics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjHzMdRhviVNMbcn8EWznJcG"
+    },
+    {
+     "title": "Micro Economics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjGO0oLSC-PZdMFYZptO4dcj"
+    },
+    {
+     "title": "Macro Economics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjG8wY-xz0uCvj8PCnLkLZeb"
+    }
+   ]
+  },
+  {
+   "name": "Masters Final Year Economics",
+   "links": [
+    {
+     "title": "Masters Macro Economics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjFjfl_a18ialrGT68D-yo_i"
+    },
+    {
+     "title": "Masters Micro Economics",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjGTtY8Nn2oz8C0DjnHOwLyo"
+    },
+    {
+     "title": "International Economics 1",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjHhNv7ScodgGMywSPPKcC5C"
+    },
+    {
+     "title": "International Economics 2",
+     "url": "https://www.youtube.com/playlist?list=PL84_c3X9rCjHlqpl3lGP5ep8TS8Qn4inh"
+    }
+   ]
+  },
+  {
+   "name": "English and Entertainment Channels",
+   "links": [
+    {
+     "title": "LEARN ENGLISH",
+     "url": "https://www.youtube.com/@MASTIKIPATHSHALA2020/playlists"
+    },
+    {
+     "title": "English with Khushi",
+     "url": "https://www.youtube.com/@englishwithkhushi"
+    },
+    {
+     "title": "Now English 24",
+     "url": "https://www.youtube.com/@nowenglish24/playlists"
+    },
+    {
+     "title": "RG Entertainment Pvt. Ltd",
+     "url": "https://www.youtube.com/@RGEntertainmentIndia"
+    },
+    {
+     "title": "SUFISCORE",
+     "url": "https://www.youtube.com/@SUFISCORE/videos"
+    }
+   ]
+  },
+  {
+   "name": "MY YouTube Chanels",
+   "links": [
+    {
+     "title": "The Greatest Storyteller",
+     "url": "https://www.youtube.com/@TheGreatestStoryteller"
+    },
+    {
+     "title": "Startup Wisely",
+     "url": "https://www.youtube.com/@StartupWisely"
+    },
+    {
+     "title": "The Daily Showbiz",
+     "url": "https://www.youtube.com/@TheDailyShowbiz"
+    },
+    {
+     "title": "Whisper Glimpse",
+     "url": "https://www.youtube.com/@WhisperGlimpse"
+    },
+    {
+     "title": "The VIP Studio Official",
+     "url": "https://www.youtube.com/@TheVIPStudioOfficial"
+    }
+   ]
+  },
+  {
+   "name": "Grow on YouTube Faster",
+   "links": [
+    {
+     "title": "Google Keyword Planner",
+     "url": "https://ads.google.com/aw/keywordplanner/home?ocid=6633866815&euid=1197169149&__u=7725052501&uscid=6633866815&__c=8561500935&authuser=0&sf=kp&sourceid=emp"
+    },
+    {
+     "title": "SocialBlade",
+     "url": "https://socialblade.com/"
+    },
+    {
+     "title": "TubeBuddy",
+     "url": "https://www.tubebuddy.com/"
+    },
+    {
+     "title": "VidIQ",
+     "url": "https://vidiq.com/"
+    },
+    {
+     "title": "VidIQ Extension",
+     "url": "https://vidiq.com/extension/"
+    },
+    {
+     "title": "Rapidtags",
+     "url": "https://rapidtags.io/"
+    },
+    {
+     "title": "Meta HashTags",
+     "url": "https://metahashtags.com/banned-hashtags/"
+    },
+    {
+     "title": "SEO & Marketing",
+     "url": "https://h-supertools.quest"
+    },
+    {
+     "title": "Sponsorships & Paid Collaborations",
+     "url": "https://socialbluebook.com/"
+    },
+    {
+     "title": "Picmaker",
+     "url": "https://www.picmaker.com/"
+    },
+    {
+     "title": "Free Music for Creators",
+     "url": "https://uppbeat.io/"
+    }
+   ]
+  },
+  {
+   "name": "Social Media Influencer List",
+   "links": [
+    {
+     "title": "YouTube Creators",
+     "url": "https://www.youtube.com/@youtubecreators"
+    },
+    {
+     "title": "YouTube Creators India",
+     "url": "https://www.youtube.com/@YouTubeCreatorsIndia"
+    },
+    {
+     "title": "Algrow",
+     "url": "https://www.youtube.com/@Algrow"
+    },
+    {
+     "title": "DecodingYT",
+     "url": "https://www.youtube.com/@decodingyt"
+    },
+    {
+     "title": "StepGrow",
+     "url": "https://www.youtube.com/@StepGrow"
+    },
+    {
+     "title": "Tech Trench",
+     "url": "https://www.youtube.com/@TechTrench"
+    },
+    {
+     "title": "Sunny Gala",
+     "url": "https://www.youtube.com/@Sunny_Gala"
+    },
+    {
+     "title": "BasicBhai",
+     "url": "https://www.youtube.com/@BasicBhai"
+    },
+    {
+     "title": "ST Unique Tech",
+     "url": "https://www.youtube.com/@stuniquetech"
+    },
+    {
+     "title": "Tech Bongo",
+     "url": "https://www.youtube.com/@TECHBONGO"
+    }
+   ]
+  },
+  {
+   "name": "Cloud Storage",
+   "links": [
+    {
+     "title": "DropBox 2TB",
+     "url": "https://www.dropbox.com/"
+    },
+    {
+     "title": "oneDrive 5GB",
+     "url": "https://onedrive.live.com"
+    },
+    {
+     "title": "Box 10GB",
+     "url": "https://www.box.com/"
+    },
+    {
+     "title": "ICE Drive 10GB",
+     "url": "https://icedrive.net"
+    },
+    {
+     "title": "iCloud 5GB",
+     "url": "https://www.icloud.com"
+    },
+    {
+     "title": "Sync 5GB",
+     "url": "https://www.sync.com"
+    },
+    {
+     "title": "pCloud 10GB",
+     "url": "https://www.pcloud.com"
+    },
+    {
+     "title": "MrdiaFire 10GB",
+     "url": "https://www.mediafire.com"
+    },
+    {
+     "title": "CBackup 10GB",
+     "url": "https://www.cbackup.com/"
+    },
+    {
+     "title": "Google Drive 15GB",
+     "url": "https://drive.google.com/drive/u/0"
+    },
+    {
+     "title": "MEGA 20GB",
+     "url": "https://mega.io"
+    },
+    {
+     "title": "Playbook 100GB",
+     "url": "https://www.playbook.com"
+    },
+    {
+     "title": "DEGOO 100GB",
+     "url": "https://degoo.com/"
+    }
+   ]
+  },
+  {
+   "name": "Social Media",
+   "links": [
+    {
+     "title": "WhatsApp",
+     "url": "https://wa.me/message/GTBIE2WCTRN4D1"
+    },
+    {
+     "title": "Messenger",
+     "url": "https://m.me/ArafatTheMaster"
+    },
+    {
+     "title": "Facebook",
+     "url": "https://www.facebook.com/ArafatTheMaster"
+    },
+    {
+     "title": "Instagram",
+     "url": "https://www.instagram.com/ArafatTheMaster"
+    },
+    {
+     "title": "Threads",
+     "url": "https://www.threads.net/@arafatthemaster"
+    },
+    {
+     "title": "Twitter",
+     "url": "https://twitter.com/ArafatTheMaster"
+    },
+    {
+     "title": "LinkedIn",
+     "url": "https://www.linkedin.com/in/arafatthemaster"
+    },
+    {
+     "title": "YouTube",
+     "url": "https://www.youtube.com/@ArafatTheMaster"
+    },
+    {
+     "title": "Telegram",
+     "url": "https://t.me/ArafatTheMaster"
+    },
+    {
+     "title": "Pinterest",
+     "url": "https://www.pinterest.co.uk/ArafatTheMaster"
+    },
+    {
+     "title": "ShrinkMe.io",
+     "url": "https://shrinkme.io/"
+    },
+    {
+     "title": "GitHub",
+     "url": "https://github.com/ArafatTheMaster"
+    }
+   ]
+  },
+  {
+   "name": "Creative Community.",
+   "links": [
+    {
+     "title": "Behance",
+     "url": "https://www.behance.net/ArafatTheMaster"
+    },
+    {
+     "title": "Dribbble",
+     "url": "https://dribbble.com/ArafatTheMaster"
+    },
+    {
+     "title": "TikTok",
+     "url": "https://www.tiktok.com/@arafatthemaster"
+    },
+    {
+     "title": "Vimeo",
+     "url": "https://vimeo.com/arafatthemaster"
+    },
+    {
+     "title": "Tumblr",
+     "url": "https://www.tumblr.com/blog/arafatthemaster"
+    },
+    {
+     "title": "Blogger",
+     "url": "http://arafatthemaster.blogspot.com"
+    },
+    {
+     "title": "WordPress",
+     "url": "http://arafatthemaster.wordpress.com"
+    }
+   ]
+  },
+  {
+   "name": "AI : Artificial intelligence",
+   "links": [
+    {
+     "title": "Profile Pic Maker.",
+     "url": "https://pfpmaker.com"
+    },
+    {
+     "title": "Vector To Magic",
+     "url": "https://vectormagic.com/"
+    },
+    {
+     "title": "AI IMAGE GENERATOR",
+     "url": "https://freeimagegenerator.com/"
+    },
+    {
+     "title": "Auto Enhance",
+     "url": "https://app.autoenhance.ai/"
+    },
+    {
+     "title": "BIGJPG",
+     "url": "https://bigjpg.com/"
+    },
+    {
+     "title": "Upscale and Enhance",
+     "url": "https://www.upscale.media/"
+    },
+    {
+     "title": "CutOut",
+     "url": "https://www.cutout.pro/passport-photo-maker/upload"
+    },
+    {
+     "title": "Remove Watermark 2",
+     "url": "https://www.watermarkremover.io/upload"
+    },
+    {
+     "title": "ClipDrop",
+     "url": "https://clipdrop.co/"
+    },
+    {
+     "title": "AI Photo Colorizer",
+     "url": "https://hotpot.ai/colorize-picture"
+    },
+    {
+     "title": "Animate your Photos",
+     "url": "https://www.myheritage.com/deep-nostalgia"
+    },
+    {
+     "title": "BRAND MARK",
+     "url": "https://brandmark.io/"
+    },
+    {
+     "title": "Business Name Generator",
+     "url": "https://namelix.com/"
+    },
+    {
+     "title": "LALAL.AI Extract vocal",
+     "url": "https://www.lalal.ai/"
+    },
+    {
+     "title": "Podcasting made easy",
+     "url": "https://podcastle.ai/"
+    },
+    {
+     "title": "Midjourney",
+     "url": "https://www.midjourney.com/"
+    },
+    {
+     "title": "AI xploria",
+     "url": "https://www.aixploria.com/en/ultimate-list-ai/"
+    }
+   ]
+  },
+  {
+   "name": "Acknowledgments",
+   "links": [
+    {
+     "title": "Simple & Smart Quiz App",
+     "url": "https://quizzory.in/"
+    }
+   ]
+  },
+  {
+   "name": "Chrome Extensions",
+   "links": [
+    {
+     "title": "IDM Integration Module",
+     "url": "https://chromewebstore.google.com/detail/idm-integration-module/ngpampappnmepgilojfohadhhmbhlaek"
+    },
+    {
+     "title": "Material You NewTab",
+     "url": "https://chromewebstore.google.com/detail/material-you-newtab/glloabhodjfmeoccmdngmhkpmdlakfbn"
+    },
+    {
+     "title": "Speech to Text (Voice Recognition)",
+     "url": "https://chromewebstore.google.com/detail/speech-to-text-voice-reco/kcgloaobfaiejoiahlhnfaolfcifjjho?hl=en"
+    },
+    {
+     "title": "Save Image as Type",
+     "url": "https://chromewebstore.google.com/detail/save-image-as-type/gabfmnliflodkdafenbcpjdlppllnemd?hl=en"
+    },
+    {
+     "title": "Attach Large Files in Gmail",
+     "url": "https://chromewebstore.google.com/detail/send-anywhere-for-gmail/amjmjholfoknokffkiolahocokcaecnc"
+    },
+    {
+     "title": "Privacy For WhatsApp Web",
+     "url": "https://chromewebstore.google.com/detail/privacy-extension-for-wha/jbojhlhhggfmmkpefknmbdhlaghehini"
+    },
+    {
+     "title": "Scribe:Docuntn & Screenshots",
+     "url": "https://chrome.google.com/webstore/detail/scribe-%E2%80%94-documentation-so/okfkdaglfjjjfefdcppliegebpoegaii"
+    },
+    {
+     "title": "ColorZilla-Made for creatives",
+     "url": "https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp"
+    },
+    {
+     "title": "Google Translate",
+     "url": "https://chromewebstore.google.com/detail/google-translate/aapbdbdomjkkjkaonfhkkikfgjllcleb?hl=en"
+    },
+    {
+     "title": "ChatGPT with internet Access",
+     "url": "https://chrome.google.com/webstore/detail/webchatgpt-chatgpt-with-i/lpfemeioodjbpieminkklglpmhlngfcn"
+    },
+    {
+     "title": "Image downloader",
+     "url": "https://chrome.google.com/webstore/detail/image-downloader-imageye/agionbommeaifngbhincahgmoflcikhm"
+    },
+    {
+     "title": "WhatFont",
+     "url": "https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm"
+    },
+    {
+     "title": "ColorZilla",
+     "url": "https://www.colorzilla.com/"
+    },
+    {
+     "title": "YoutubeDigest",
+     "url": "https://chrome.google.com/webstore/detail/youtubedigest-summarize-u/agjkjablkiapmpbeglmdcmhnihlofija"
+    },
+    {
+     "title": "Youtube Adblocker",
+     "url": "https://chromewebstore.google.com/detail/video-ad-block-youtube/okepkpmjhegbhmnnondmminfgfbjddpb"
+    }
+   ]
+  },
+  {
+   "name": "Discover & Watch",
+   "links": [
+    {
+     "title": "StopNCII",
+     "url": "https://stopncii.org/"
+    }
+   ]
+  },
+  {
+   "name": "Code Editors",
+   "links": [
+    {
+     "title": "ChatGPT",
+     "url": "https://chat.openai.com/"
+    },
+    {
+     "title": "CodePen",
+     "url": "https://codepen.io/trending"
+    },
+    {
+     "title": "Tiiny.Host",
+     "url": "https://tiiny.host/"
+    },
+    {
+     "title": "Online App Maker",
+     "url": "https://www.webintoapp.com/app-maker"
+    },
+    {
+     "title": "SAVE A WEBSITE TO ZIP",
+     "url": "https://saveweb2zip.com/en"
+    }
+   ]
+  },
+  {
+   "name": "Most Popular Features",
+   "links": [
+    {
+     "title": "Search Engine Optimization",
+     "url": "https://www.youtube.com/playlist?list=PLjVLYmrlmjGdNxIBIdaDEHtI4gAxaYoq1"
+    }
+   ]
+  }
+ ]
+}

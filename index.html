@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Link Vault: your bookmarks, grouped under headings</title>
+<title>Omar Faruk | Link Vault: bookmarks grouped under headings</title>
 <meta name="description" content="Save the links you need, group them under headings, and open them in one tap. Your data stays on your device, or syncs when you sign in.">
 <meta name="author" content="Arafat Ahmed">
 <meta name="copyright" content="Arafat Ahmed">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Link Vault: your bookmarks, grouped under headings">
 <meta property="og:description" content="Save the links you need, group them under headings, and open them in one tap.">
-<meta property="og:site_name" content="Link Vault">
+<meta property="og:site_name" content="Omar Faruk">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="Arafat Ahmed">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -20,11 +20,11 @@
 <meta name="theme-color" content="#0b1018">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Link Vault">
+<meta name="apple-mobile-web-app-title" content="Omar Faruk">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- release version: format YYYY.MM.DD.NN. Bump it on EVERY release. Keep name before content. -->
-<meta name="app-version" content="2026.12.21.03">
+<meta name="app-version" content="2026.12.21.05">
 
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,25 +43,61 @@
 <div class="blob b3" aria-hidden="true"></div>
 
 <header class="topbar glass">
-  <a class="brand" href="./" aria-label="Link Vault, home">
-    <img src="favicon.svg" alt="" width="32" height="32">
-    <span>Link Vault</span>
+  <a class="brand" href="./" aria-label="Omar Faruk, home">
+    <img src="favicon.svg" alt="" width="34" height="34">
+    <span>Omar Faruk</span>
   </a>
   <label class="search">
     <span data-icon="search" aria-hidden="true"></span>
     <input id="search" type="search" placeholder="Search links and groups   ( / )" autocomplete="off" aria-label="Search links and groups">
   </label>
-  <div class="actions">
+  <div class="actions main">
     <button class="btn primary" id="add-link" type="button"><span data-icon="plus" aria-hidden="true"></span><span class="lbl">Add link</span></button>
     <button class="btn" id="add-group" type="button"><span data-icon="folder" aria-hidden="true"></span><span class="lbl">New group</span></button>
-    <button class="btn icon" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false"><span data-icon="moon" aria-hidden="true"></span></button>
-    <button class="btn icon" id="open-settings" type="button" aria-label="Settings and backup"><span data-icon="gear" aria-hidden="true"></span></button>
+  </div>
+  <div class="actions tools">
+    <button class="btn icon" id="index-toggle" type="button" aria-label="Show index" aria-pressed="true" aria-controls="index" title="Hide index"><span data-icon="sidebar" aria-hidden="true"></span></button>
+    <button class="btn icon" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false" title="Switch theme"><span data-icon="moon" aria-hidden="true"></span></button>
+    <button class="btn icon" id="open-settings" type="button" aria-label="Menu and settings" aria-haspopup="true" aria-expanded="false" aria-controls="app-menu" title="Menu and settings"><span data-icon="gear" aria-hidden="true"></span></button>
+  </div>
+
+  <div id="app-menu" class="app-menu" hidden>
+    <p class="menu-label">View</p>
+    <button class="mrow" id="mi-index" type="button" data-keep aria-pressed="true"><span data-icon="sidebar" aria-hidden="true"></span><span class="ml">Show index</span><span class="sw" aria-hidden="true"></span></button>
+    <button class="mrow" id="mi-fav" type="button" data-keep aria-pressed="true"><span data-icon="image" aria-hidden="true"></span><span class="ml">Site icons <small>(sent to Google)</small></span><span class="sw" aria-hidden="true"></span></button>
+
+    <p class="menu-label">Your links</p>
+    <button class="mrow" id="seed-btn" type="button"><span data-icon="folder" aria-hidden="true"></span><span class="ml">Add my saved links <small>(<span data-seed-count></span>)</small></span></button>
+    <button class="mrow" id="export-btn" type="button"><span data-icon="download" aria-hidden="true"></span><span class="ml">Export backup (JSON)</span></button>
+    <button class="mrow" id="import-btn" type="button"><span data-icon="upload" aria-hidden="true"></span><span class="ml">Import links</span></button>
+
+    <p class="menu-label">Account</p>
+    <div id="acct-out">
+      <button class="mrow" type="button" data-signin><span data-icon="login" aria-hidden="true"></span><span class="ml">Sign in with Google <small>(sync devices)</small></span></button>
+    </div>
+    <div id="acct-in" hidden>
+      <p class="menu-note">Signed in as <b id="acct-name"></b></p>
+      <p class="menu-note"><span id="sync-status" role="status" aria-live="polite"></span></p>
+      <button class="mrow" id="signout-btn" type="button"><span data-icon="login" aria-hidden="true"></span><span class="ml">Sign out</span></button>
+    </div>
+
+    <p class="menu-label">App</p>
+    <button class="mrow" type="button" data-install hidden><span data-icon="download" aria-hidden="true"></span><span class="ml">Install app</span></button>
+    <button class="mrow" type="button" data-update data-keep><span data-icon="refresh" aria-hidden="true"></span><span class="ml">Check for updates</span></button>
+    <p class="menu-note"><span data-update-status role="status" aria-live="polite"></span></p>
+    <p class="menu-note">Version <b data-app-version></b></p>
+
+    <button class="mrow danger" id="wipe-btn" type="button"><span data-icon="trash" aria-hidden="true"></span><span class="ml">Delete all data</span></button>
   </div>
 </header>
+<input id="import-file" type="file" accept=".json,.html,.htm,application/json,text/html" hidden>
 
 <div class="layout">
   <nav class="index glass" id="index" aria-label="Groups" hidden>
-    <p class="index-title">Index</p>
+    <div class="index-head">
+      <p class="index-title">Index</p>
+      <button class="ib" id="index-close" type="button" aria-label="Hide index" title="Hide index"><span data-icon="close" aria-hidden="true"></span></button>
+    </div>
     <ul id="index-list"></ul>
   </nav>
 
@@ -84,7 +120,7 @@
       <p>Create a heading such as Courses, Jobs or Tools, then add links under it.</p>
       <div class="row">
         <button class="btn primary" id="empty-add-group" type="button"><span data-icon="folder" aria-hidden="true"></span><span>Create first group</span></button>
-        <button class="btn" id="load-starter" type="button">Start with sample groups</button>
+        <button class="btn" id="load-starter" type="button">Load my saved links (<span data-seed-count></span>)</button>
       </div>
     </section>
   </main>
@@ -146,43 +182,9 @@
   </div>
 </dialog>
 
-<!-- Dialog: settings -->
-<dialog id="settings-dialog" class="modal glass" aria-labelledby="settings-title">
-  <h2 id="settings-title">Settings and backup</h2>
-  <div class="set-list">
-    <label class="switch"><input type="checkbox" id="fav-toggle"><span>Show site icons (favicons)</span></label>
-    <p class="hint">When on, each link’s domain name is sent to Google’s icon service to fetch its icon. Turn it off and nothing leaves your device.</p>
-    <div class="row wrap">
-      <button class="btn" id="export-btn" type="button"><span data-icon="download" aria-hidden="true"></span><span>Export backup (JSON)</span></button>
-      <button class="btn" id="import-btn" type="button"><span data-icon="upload" aria-hidden="true"></span><span>Import</span></button>
-      <input id="import-file" type="file" accept=".json,.html,.htm,application/json,text/html" hidden>
-    </div>
-    <p class="hint">Import accepts a JSON backup or a bookmarks HTML file exported from Chrome, Edge or Firefox. Nothing you already have is removed; new links are added.</p>
-    <hr>
-    <div id="acct-out">
-      <p class="hint">Sign in to save your links in the cloud and open the same list on your phone and computer.</p>
-      <div class="row wrap"><button class="btn primary" type="button" data-signin>Sign in with Google</button></div>
-    </div>
-    <div id="acct-in" hidden>
-      <p class="hint">Signed in as <b id="acct-name"></b></p>
-      <p class="hint"><span id="sync-status" role="status" aria-live="polite"></span></p>
-      <div class="row wrap"><button class="btn" type="button" id="signout-btn">Sign out</button></div>
-    </div>
-    <hr>
-    <div class="row wrap">
-      <button class="btn primary" type="button" data-install hidden><span data-icon="download" aria-hidden="true"></span><span>Install app</span></button>
-      <button class="btn" type="button" data-update>Check for updates</button>
-    </div>
-    <p class="hint"><span data-update-status role="status" aria-live="polite"></span></p>
-    <p class="hint">Version: <b data-app-version></b></p>
-    <hr>
-    <button class="btn danger" id="wipe-btn" type="button">Delete all data</button>
-  </div>
-  <div class="row end"><button class="btn primary" type="button" data-close>Done</button></div>
-</dialog>
-
 <div id="toast" class="toast glass" role="status" aria-live="polite" hidden></div>
 
+<script defer src="js/seed.js"></script>
 <script defer src="js/main.js"></script>
 <script defer src="js/pwa.js"></script>
 <script type="module" src="js/cloud.js"></script>
