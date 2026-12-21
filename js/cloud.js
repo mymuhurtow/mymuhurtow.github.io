@@ -1,4 +1,4 @@
-/* cloud.js: Google sign-in + Firestore sync for লিংক ভল্ট
+/* cloud.js: Google sign-in + Firestore sync for Link Vault
  * Data path: users/{uid}/groups/{groupId} = { name, order, collapsed, links[], updatedAt }
  * main.js stays the source for the UI; this file mirrors changes to the cloud and applies remote changes.
  * User text is never put into innerHTML here (textContent only).
@@ -27,16 +27,16 @@ const sig = (g, i) => JSON.stringify([g.name, !!g.collapsed, i, g.links.map((l) 
 
 function explain(e) {
   const c = (e && e.code) || '';
-  if (c === 'auth/unauthorized-domain') return 'এই ডোমেইন Firebase-এ অনুমোদিত নয়। Authentication > Settings > Authorized domains-এ যোগ করুন।';
-  if (c === 'auth/operation-not-allowed') return 'Firebase-এ Google সাইন-ইন চালু করা হয়নি।';
-  if (c === 'permission-denied') return 'অনুমতি নেই। firestore.rules ফাইলটি Firebase-এ publish করুন।';
-  if (c === 'auth/network-request-failed') return 'ইন্টারনেট সংযোগ নেই।';
-  return 'কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন।';
+  if (c === 'auth/unauthorized-domain') return 'This domain is not authorized in Firebase. Add it under Authentication > Settings > Authorized domains.';
+  if (c === 'auth/operation-not-allowed') return 'Google sign-in is not enabled in Firebase yet.';
+  if (c === 'permission-denied') return 'Permission denied. Publish firestore.rules in the Firebase console.';
+  if (c === 'auth/network-request-failed') return 'No internet connection.';
+  return 'Something went wrong. Please try again.';
 }
 
 /* ---------- sign in / out ---------- */
 async function signIn() {
-  if (location.protocol === 'file:') { LV.toast('সাইন-ইন করতে https সাইট বা http://localhost-এ খুলুন।'); return; }
+  if (location.protocol === 'file:') { LV.toast('To sign in, open the app from an https site or http://localhost.'); return; }
   const provider = new GoogleAuthProvider();
   provider.setCustomParameters({ prompt: 'select_account' });
   try {
@@ -58,7 +58,7 @@ getRedirectResult(auth).catch((e) => LV.toast(explain(e)));
 /* ---------- push local changes to the cloud ---------- */
 function schedule() {
   if (!user) return;
-  setStatus('সিঙ্ক হচ্ছে…');
+  setStatus('Syncing…');
   clearTimeout(timer);
   timer = setTimeout(push, 700);
 }
@@ -84,17 +84,17 @@ async function push() {
   Array.from(synced.keys()).forEach((id) => {
     if (!ids.has(id)) { ops.push((b) => b.delete(doc(col, id))); synced.delete(id); }
   });
-  if (!ops.length) { setStatus('সিঙ্ক চালু আছে'); return; }
+  if (!ops.length) { setStatus('Sync is on'); return; }
   try {
     for (let i = 0; i < ops.length; i += 400) {
       const b = writeBatch(db);
       ops.slice(i, i + 400).forEach((f) => f(b));
       await b.commit();
     }
-    setStatus('সব ডিভাইসে সিঙ্ক হয়েছে');
+    setStatus('Synced across your devices');
   } catch (e) {
     synced.clear();                       // retry everything next time
-    setStatus('সিঙ্ক করা যায়নি');
+    setStatus('Sync failed');
     LV.toast(explain(e));
   }
 }
@@ -119,15 +119,15 @@ function startListening() {
       const res = LV.mergeGroups(remote, LV.getGroups());
       try { localStorage.setItem(flag, '1'); } catch (e) { /* ignore */ }
       LV.setGroups(res.groups);
-      if (res.addedLinks || res.addedGroups) LV.toast('এই ডিভাইসের লিংকগুলো ক্লাউডে যোগ করা হয়েছে');
+      if (res.addedLinks || res.addedGroups) LV.toast('Links from this device were added to your cloud list');
       schedule();
       return;
     }
     const local = LV.getGroups();
     const same = local.length === remote.length && remote.every((g, i) => sig(g, i) === sig(local[i], i));
     if (!same) LV.setGroups(remote);
-    setStatus(snap.metadata.fromCache ? 'অফলাইন, সংযোগ এলে সিঙ্ক হবে' : 'সব ডিভাইসে সিঙ্ক হয়েছে');
-  }, (e) => { setStatus('সিঙ্ক করা যায়নি'); LV.toast(explain(e)); });
+    setStatus(snap.metadata.fromCache ? 'Offline. Changes sync when you are back online' : 'Synced across your devices');
+  }, (e) => { setStatus('Sync failed'); LV.toast(explain(e)); });
 }
 
 /* ---------- auth state ---------- */
@@ -141,11 +141,11 @@ onAuthStateChanged(auth, (u) => {
   ui.inn.hidden = !u;
   ui.chip.dataset.state = u ? 'on' : 'off';
   if (u) {
-    ui.name.textContent = u.displayName ? `${u.displayName} (${u.email || ''})` : (u.email || 'সাইন-ইন করা আছে');
-    setStatus('সিঙ্ক হচ্ছে…');
+    ui.name.textContent = u.displayName ? `${u.displayName} (${u.email || ''})` : (u.email || 'Signed in');
+    setStatus('Syncing…');
     startListening();
   } else {
-    setStatus('সিঙ্ক বন্ধ, ডেটা শুধু এই ডিভাইসে');
-    if (was) { LV.setGroups([]); LV.toast('সাইন আউট হয়েছে। আপনার ডেটা ক্লাউডে নিরাপদ আছে।'); }
+    setStatus('Sync is off. Data stays on this device');
+    if (was) { LV.setGroups([]); LV.toast('Signed out. Your data is safe in the cloud.'); }
   }
 });
