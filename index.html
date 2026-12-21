@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>লিংক ভল্ট — আমার বুকমার্ক ও গ্রুপ করা লিংক</title>
+<meta name="description" content="প্রয়োজনীয় ওয়েবসাইটের লিংক সেভ করুন, হেডিং দিয়ে গ্রুপ করে সাজান এবং এক ক্লিকে খুলুন। ডেটা থাকে আপনার ডিভাইসেই।">
+<meta name="author" content="Arafat Ahmed">
+<meta name="copyright" content="Arafat Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="লিংক ভল্ট — আমার বুকমার্ক ও গ্রুপ করা লিংক">
+<meta property="og:description" content="প্রয়োজনীয় ওয়েবসাইটের লিংক সেভ করুন, হেডিং দিয়ে গ্রুপ করে সাজান এবং এক ক্লিকে খুলুন। ডেটা থাকে আপনার ডিভাইসেই।">
+<meta property="og:site_name" content="লিংক ভল্ট">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="Arafat Ahmed">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<!-- App mode (installable PWA) -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#07121c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="লিংক ভল্ট">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- release version: format YYYY.MM.DD.NN. Bump it on EVERY release. Keep name before content. -->
+<meta name="app-version" content="2026.12.21.02">
+
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/pwa.css">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"লিংক ভল্ট","description":"হেডিং দিয়ে গ্রুপ করা ব্যক্তিগত বুকমার্ক ম্যানেজার","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"bn","author":{"@type":"Person","name":"Arafat Ahmed"}}
+</script>
+</head>
+<body>
+<div class="blob b1" aria-hidden="true"></div>
+<div class="blob b2" aria-hidden="true"></div>
+<div class="blob b3" aria-hidden="true"></div>
+
+<header class="topbar glass">
+  <a class="brand" href="./" aria-label="লিংক ভল্ট, হোম">
+    <img src="favicon.svg" alt="" width="34" height="34">
+    <span>লিংক ভল্ট</span>
+  </a>
+  <label class="search">
+    <span data-icon="search" aria-hidden="true"></span>
+    <input id="search" type="search" placeholder="লিংক বা গ্রুপ খুঁজুন…  ( / চাপুন )" autocomplete="off" aria-label="লিংক বা গ্রুপ খুঁজুন">
+  </label>
+  <div class="actions">
+    <button class="btn primary" id="add-link" type="button"><span data-icon="plus" aria-hidden="true"></span><span class="lbl">লিংক</span></button>
+    <button class="btn" id="add-group" type="button"><span data-icon="folder" aria-hidden="true"></span><span class="lbl">গ্রুপ</span></button>
+    <button class="btn icon" id="theme-toggle" type="button" aria-label="থিম বদলান" aria-pressed="false"><span data-icon="moon" aria-hidden="true"></span></button>
+    <button class="btn icon" id="open-settings" type="button" aria-label="সেটিংস"><span data-icon="gear" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero reveal">
+    <p class="eyebrow">আপনার ব্যক্তিগত বুকমার্ক ভল্ট</p>
+    <h1>দরকারি লিংক, <span class="grad">সাজানো এক জায়গায়</span></h1>
+    <p class="lead">লিংক সেভ করুন, হেডিং দিয়ে গ্রুপ করুন, এক ক্লিকে খুলুন। সব ডেটা থাকে আপনার ডিভাইসেই।</p>
+    <ul class="stats" aria-label="পরিসংখ্যান">
+      <li class="glass"><b id="stat-groups">০</b><span>গ্রুপ</span></li>
+      <li class="glass"><b id="stat-links">০</b><span>লিংক</span></li>
+    </ul>
+    <div class="sync-chip glass" id="sync-chip" data-state="off">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="sync-chip-text">সিঙ্ক বন্ধ, ডেটা শুধু এই ডিভাইসে</span>
+      <button class="btn small" type="button" data-signin id="chip-signin">Google দিয়ে সাইন-ইন</button>
+    </div>
+  </section>
+
+  <section id="groups" class="groups" aria-live="polite" aria-label="লিংকের গ্রুপসমূহ"></section>
+
+  <section id="empty" class="empty glass" hidden>
+    <h2 id="empty-title">এখনো কোনো গ্রুপ নেই</h2>
+    <p id="empty-text">প্রথমে একটি হেডিং (গ্রুপ) বানান, যেমন “কোর্স”, “জব”, “টুলস”। তারপর তার ভেতরে লিংক যোগ করুন।</p>
+    <div class="row">
+      <button class="btn primary" id="empty-add-group" type="button"><span data-icon="folder" aria-hidden="true"></span><span>প্রথম গ্রুপ বানান</span></button>
+      <button class="btn" id="load-starter" type="button">নমুনা গ্রুপ দিয়ে শুরু করুন</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-credit glass">
+  <p>Copyright © <span id="credit-year">2026</span> | All rights reserved.</p>
+  <p>Developed By - <a href="https://wa.me/8801786945337" target="_blank" rel="noopener noreferrer">Arafat Ahmed</a></p>
+</footer>
+<script>document.getElementById('credit-year').textContent = new Date().getFullYear();</script>
+
+<!-- ডায়ালগ: লিংক যোগ/সম্পাদনা -->
+<dialog id="link-dialog" class="modal glass" aria-labelledby="link-dialog-title">
+  <form id="link-form" novalidate>
+    <h2 id="link-dialog-title">নতুন লিংক</h2>
+    <label class="field"><span>লিংক (URL)</span>
+      <input id="lf-url" type="text" inputmode="url" autocomplete="off" placeholder="example.com বা https://example.com" required>
+    </label>
+    <label class="field"><span>নাম <small>(ফাঁকা রাখলে ওয়েবসাইটের নাম বসবে)</small></span>
+      <input id="lf-title" type="text" maxlength="120" autocomplete="off" placeholder="যেমন: Canva">
+    </label>
+    <label class="field"><span>গ্রুপ (হেডিং)</span>
+      <select id="lf-group"></select>
+    </label>
+    <label class="field" id="lf-new-wrap" hidden><span>নতুন গ্রুপের নাম</span>
+      <input id="lf-newgroup" type="text" maxlength="80" autocomplete="off" placeholder="যেমন: গ্রাফিক্স ডিজাইন">
+    </label>
+    <p id="lf-error" class="error" role="alert"></p>
+    <div class="row end">
+      <button class="btn" type="button" data-close>বাতিল</button>
+      <button class="btn primary" type="submit">সেভ করুন</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ডায়ালগ: গ্রুপ তৈরি/নাম বদল -->
+<dialog id="group-dialog" class="modal glass" aria-labelledby="group-dialog-title">
+  <form id="group-form" novalidate>
+    <h2 id="group-dialog-title">নতুন গ্রুপ</h2>
+    <label class="field"><span>গ্রুপের নাম (হেডিং)</span>
+      <input id="gf-name" type="text" maxlength="80" autocomplete="off" placeholder="যেমন: My Courses" required>
+    </label>
+    <p id="gf-error" class="error" role="alert"></p>
+    <div class="row end">
+      <button class="btn" type="button" data-close>বাতিল</button>
+      <button class="btn primary" type="submit">সেভ করুন</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ডায়ালগ: নিশ্চিতকরণ -->
+<dialog id="confirm-dialog" class="modal glass" aria-labelledby="confirm-title">
+  <h2 id="confirm-title">নিশ্চিত করুন</h2>
+  <p id="confirm-text"></p>
+  <div class="row end">
+    <button class="btn" type="button" data-close>না, থাক</button>
+    <button class="btn danger" type="button" id="confirm-ok">হ্যাঁ, মুছুন</button>
+  </div>
+</dialog>
+
+<!-- ডায়ালগ: সেটিংস -->
+<dialog id="settings-dialog" class="modal glass" aria-labelledby="settings-title">
+  <h2 id="settings-title">সেটিংস ও ব্যাকআপ</h2>
+  <div class="set-list">
+    <label class="switch"><input type="checkbox" id="fav-toggle"><span>সাইটের ছোট আইকন (favicon) দেখান</span></label>
+    <p class="hint">চালু থাকলে প্রতিটি লিংকের ডোমেইন নাম আইকন আনতে Google-এর সার্ভিসে যায়। বন্ধ রাখলে কিছুই বাইরে যায় না।</p>
+    <div class="row wrap">
+      <button class="btn" id="export-btn" type="button"><span data-icon="download" aria-hidden="true"></span><span>ব্যাকআপ (JSON)</span></button>
+      <button class="btn" id="import-btn" type="button"><span data-icon="upload" aria-hidden="true"></span><span>ইমপোর্ট</span></button>
+      <input id="import-file" type="file" accept=".json,.html,.htm,application/json,text/html" hidden>
+    </div>
+    <p class="hint">ইমপোর্টে JSON ব্যাকআপ অথবা Chrome/Edge/Firefox থেকে এক্সপোর্ট করা বুকমার্ক (HTML) ফাইল দেওয়া যায়। বর্তমান লিংক মুছবে না, নতুনগুলো যোগ হবে।</p>
+    <hr>
+    <div id="acct-out">
+      <p class="hint">সাইন-ইন করলে লিংকগুলো ক্লাউডে সেভ হবে এবং ফোন ও কম্পিউটারে একই লিংক পাবেন।</p>
+      <div class="row wrap"><button class="btn primary" type="button" data-signin>Google দিয়ে সাইন-ইন</button></div>
+    </div>
+    <div id="acct-in" hidden>
+      <p class="hint">সাইন-ইন করা আছে: <b id="acct-name"></b></p>
+      <p class="hint"><span id="sync-status" role="status" aria-live="polite"></span></p>
+      <div class="row wrap"><button class="btn" type="button" id="signout-btn">সাইন আউট</button></div>
+    </div>
+    <hr>
+    <div class="row wrap">
+      <button class="btn primary" type="button" data-install hidden><span data-icon="download" aria-hidden="true"></span><span>অ্যাপ ইনস্টল করুন</span></button>
+      <button class="btn" type="button" data-update>আপডেট আছে কিনা দেখুন</button>
+    </div>
+    <p class="hint"><span data-update-status role="status" aria-live="polite"></span></p>
+    <p class="hint">ভার্সন: <b data-app-version></b></p>
+    <hr>
+    <button class="btn danger" id="wipe-btn" type="button">সব ডেটা মুছে ফেলুন</button>
+  </div>
+  <div class="row end"><button class="btn primary" type="button" data-close>বন্ধ করুন</button></div>
+</dialog>
+
+<div id="toast" class="toast glass" role="status" aria-live="polite" hidden></div>
+
+<script defer src="js/main.js"></script>
+<script defer src="js/pwa.js"></script>
+<script type="module" src="js/cloud.js"></script>
+</body>
+</html>
