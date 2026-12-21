@@ -21,12 +21,17 @@
     chev: '<path d="M6 9l6 6 6-6"/>',
     more: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
     copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/>',
-    gear: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',
+    gear: '<path d="M10.3 5.1 L10.6 2.6 L13.4 2.6 L13.7 5.1 L15.7 5.9 L17.7 4.4 L19.6 6.3 L18.1 8.3 L18.9 10.3 L21.4 10.6 L21.4 13.4 L18.9 13.7 L18.1 15.7 L19.6 17.7 L17.7 19.6 L15.7 18.1 L13.7 18.9 L13.4 21.4 L10.6 21.4 L10.3 18.9 L8.3 18.1 L6.3 19.6 L4.4 17.7 L5.9 15.7 L5.1 13.7 L2.6 13.4 L2.6 10.6 L5.1 10.3 L5.9 8.3 L4.4 6.3 L6.3 4.4 L8.3 5.9Z"/><circle cx="12" cy="12" r="3"/>',
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/>',
     search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
     download: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>',
     upload: '<path d="M12 16V5M7 9l5-5 5 5M5 20h14"/>',
+    sidebar: '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/>',
+    close: '<path d="M6 6l12 12M18 6L6 18"/>',
+    login: '<path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/>',
+    refresh: '<path d="M20 11a8 8 0 0 0-14-4.5L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4.5L20 15M20 20v-5h-5"/>',
+    image: '<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="M21 15l-5-5L5 21"/>',
     folder: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/>'
   };
   function icon(name) {
@@ -341,13 +346,35 @@
     return card;
   }
 
-  /* index rail + scroll spy */
+  /* index rail (open / hide) + scroll spy */
+  const INDEX_KEY = 'linkvault:index';
+  let indexOn = true;
+  try { indexOn = localStorage.getItem(INDEX_KEY) !== '0'; } catch (e) { /* ignore */ }
+  let indexHasItems = false;
+  function paintIndex() {
+    $('#index').hidden = !indexHasItems || !indexOn;
+    const t = $('#index-toggle');
+    t.setAttribute('aria-pressed', String(indexOn));
+    t.title = indexOn ? 'Hide index' : 'Show index';
+    t.disabled = !indexHasItems;
+    $('#mi-index').setAttribute('aria-pressed', String(indexOn));
+  }
+  function setIndex(on) {
+    indexOn = on;
+    try { localStorage.setItem(INDEX_KEY, on ? '1' : '0'); } catch (e) { /* ignore */ }
+    paintIndex();
+  }
+  $('#index-toggle').addEventListener('click', () => setIndex(!indexOn));
+  $('#mi-index').addEventListener('click', () => setIndex(!indexOn));
+  $('#index-close').addEventListener('click', () => { setIndex(false); $('#index-toggle').focus(); });
+
   let spy = null;
   function renderIndex(items) {
     const nav = $('#index');
     const ul = $('#index-list');
     ul.replaceChildren();
-    nav.hidden = items.length === 0;
+    indexHasItems = items.length > 0;
+    paintIndex();
     items.forEach(({ g, n }) => ul.append(h('li', {},
       h('a', { href: '#g-' + g.id, 'data-gid': g.id },
         h('span', { class: 't', text: g.name }), h('span', { class: 'lead-dots', 'aria-hidden': 'true' }), h('span', { class: 'n', text: nf.format(n) })))));
@@ -477,7 +504,6 @@
       const res = mergeGroups(state.groups, incoming);
       state.groups = res.groups;
       commit();
-      $('#settings-dialog').close();
       toast(`Import finished: ${plural(res.addedLinks, 'new link', 'new links')}, ${plural(res.addedGroups, 'new group', 'new groups')}`);
     } catch (e) {
       toast('Could not read that file. Choose a JSON backup or a bookmarks HTML file.');
@@ -491,34 +517,74 @@
   });
   $('#export-btn').addEventListener('click', exportJson);
 
-  /* ---------- settings ---------- */
-  $('#open-settings').addEventListener('click', () => { $('#fav-toggle').checked = showFav; $('#settings-dialog').showModal(); });
-  $('#fav-toggle').addEventListener('change', (e) => {
-    showFav = e.target.checked;
+  /* ---------- app menu (gear icon) ---------- */
+  const menuBtn = $('#open-settings');
+  const menuEl = $('#app-menu');
+  function openAppMenu() {
+    closeMenu();
+    menuEl.hidden = false;
+    menuBtn.setAttribute('aria-expanded', 'true');
+    const first = menuEl.querySelector('.mrow:not([hidden])');
+    if (first) first.focus({ preventScroll: true });
+  }
+  function closeAppMenu(focusBack) {
+    if (menuEl.hidden) return;
+    menuEl.hidden = true;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    if (focusBack) menuBtn.focus();
+  }
+  menuBtn.addEventListener('click', () => (menuEl.hidden ? openAppMenu() : closeAppMenu()));
+  document.addEventListener('click', (e) => {
+    if (!menuEl.hidden && !menuEl.contains(e.target) && !menuBtn.contains(e.target)) closeAppMenu();
+  });
+  menuEl.addEventListener('click', (e) => {
+    const b = e.target.closest('.mrow');
+    if (b && !('keep' in b.dataset)) closeAppMenu();
+  });
+  menuEl.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    const rows = $$('.mrow:not([hidden])', menuEl);
+    const i = rows.indexOf(document.activeElement);
+    if (i < 0) return;
+    e.preventDefault();
+    rows[(i + (e.key === 'ArrowDown' ? 1 : -1) + rows.length) % rows.length].focus();
+  });
+
+  const paintFav = () => $('#mi-fav').setAttribute('aria-pressed', String(showFav));
+  $('#mi-fav').addEventListener('click', () => {
+    showFav = !showFav;
     try { localStorage.setItem(FAV_KEY, showFav ? '1' : '0'); } catch (err) { /* ignore */ }
+    paintFav();
     render();
   });
   $('#wipe-btn').addEventListener('click', () => {
     const snap = JSON.stringify(state);
     askConfirm('Delete all data?', 'Every group and link will be deleted. If you are signed in, they are deleted from the cloud too. Export a backup first if you are unsure.', 'Delete everything', () => {
       state = { groups: [] };
-      $('#settings-dialog').close();
       commit();
       toast('All data deleted', 'Undo', () => { state = clean(JSON.parse(snap)); commit(); });
     });
   });
 
-  /* ---------- sample groups ---------- */
-  const STARTER = [
-    { name: 'Search and AI', links: [['Google', 'https://www.google.com/'], ['Gemini', 'https://gemini.google.com/'], ['Claude', 'https://claude.ai/'], ['ChatGPT', 'https://chat.openai.com/']] },
-    { name: 'Design tools', links: [['Canva', 'https://www.canva.com/'], ['Figma', 'https://www.figma.com/'], ['Photopea', 'https://www.photopea.com/']] },
-    { name: 'Web development', links: [['GitHub', 'https://github.com/'], ['W3Schools', 'https://www.w3schools.com/'], ['Netlify', 'https://www.netlify.com/']] }
-  ];
-  $('#load-starter').addEventListener('click', () => {
-    STARTER.forEach((s) => state.groups.push({ id: uid(), name: s.name, collapsed: false, links: s.links.map(([title, url]) => ({ id: uid(), title, url })) }));
+  /* ---------- my saved links (js/seed.js) ---------- */
+  const seed = Array.isArray(window.LV_SEED) ? window.LV_SEED : [];
+  const seedCount = seed.reduce((n, g) => n + g.links.length, 0);
+  function loadSeed() {
+    const incoming = seed.map((g) => ({ name: g.name, links: g.links.map(([title, url]) => ({ title, url })) }));
+    const res = mergeGroups(state.groups, incoming);
+    state.groups = res.groups;
     commit();
-    toast('Sample groups added. Edit them however you like.');
+    toast(res.addedLinks || res.addedGroups
+      ? `Added ${plural(res.addedLinks, 'link', 'links')} in ${plural(res.addedGroups, 'new group', 'new groups')}`
+      : 'Everything from your saved list is already here');
+  }
+  ['#load-starter', '#seed-btn'].forEach((sel2) => {
+    const b = $(sel2);
+    if (!b) return;
+    if (!seed.length) { b.hidden = true; return; }
+    b.addEventListener('click', loadSeed);
   });
+  $$('[data-seed-count]').forEach((n) => { n.textContent = nf.format(seedCount); });
 
   /* ---------- top bar wiring ---------- */
   $('#add-link').addEventListener('click', () => openLink({}));
@@ -526,7 +592,7 @@
   $('#empty-add-group').addEventListener('click', () => openGroup());
   $('#search').addEventListener('input', (e) => { query = e.target.value; render(); });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeMenu();
+    if (e.key === 'Escape') { closeMenu(); closeAppMenu(true); }
     const typing = /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || '');
     if (e.key === '/' && !typing && !document.querySelector('dialog[open]')) { e.preventDefault(); $('#search').focus(); }
     if (e.key === 'Escape' && document.activeElement === $('#search') && query) { $('#search').value = ''; query = ''; render(); }
@@ -545,5 +611,6 @@
   $$('[data-icon]').forEach((n) => n.replaceChildren(icon(n.dataset.icon)));
   load();
   paintTheme();
+  paintFav();
   render();
 })();
