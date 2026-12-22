@@ -1,5 +1,5 @@
 /* cloud.js: Google sign-in + Firestore sync for Link Vault
- * Data path: users/{uid}/groups/{groupId} = { name, order, collapsed, links[], updatedAt }
+ * Data path: users/{uid}/groups/{groupId} = { name, order, color, links[], updatedAt }
  * main.js stays the source for the UI; this file mirrors changes to the cloud and applies remote changes.
  * User text is never put into innerHTML here (textContent only).
  */
@@ -14,6 +14,7 @@ import {
 const LV = window.LinkVault;
 const $ = (s) => document.querySelector(s);
 if (!LV) { console.error('LinkVault bridge missing'); }
+if (LV) LV.cloudReady = true;   // tells main.js the sign-in code loaded
 
 const ui = {
   out: $('#acct-out'), inn: $('#acct-in'), name: $('#acct-name'), status: $('#sync-status'),
@@ -23,7 +24,7 @@ const setStatus = (t) => { ui.status.textContent = t; ui.chipText.textContent = 
 
 let user = null, unsub = null, timer = 0;
 let synced = new Map();            // groupId -> signature of what the cloud already has
-const sig = (g, i) => JSON.stringify([g.name, !!g.collapsed, i, g.links.map((l) => [l.id, l.title, l.url])]);
+const sig = (g, i) => JSON.stringify([g.name, g.color || 'blue', i, g.links.map((l) => [l.id, l.title, l.url])]);
 
 function explain(e) {
   const c = (e && e.code) || '';
@@ -31,7 +32,7 @@ function explain(e) {
   if (c === 'auth/operation-not-allowed') return 'Google sign-in is not enabled in Firebase yet.';
   if (c === 'permission-denied') return 'Permission denied. Publish firestore.rules in the Firebase console.';
   if (c === 'auth/network-request-failed') return 'No internet connection.';
-  return 'Something went wrong. Please try again.';
+  return 'Sign-in failed' + (c ? ' (' + c + ')' : '') + '. Please try again.';
 }
 
 /* ---------- sign in / out ---------- */
@@ -74,7 +75,7 @@ async function push() {
     const s = sig(g, i);
     if (synced.get(g.id) !== s) {
       ops.push((b) => b.set(doc(col, g.id), {
-        name: g.name, order: i, collapsed: !!g.collapsed,
+        name: g.name, order: i, color: g.color || 'blue', collapsed: false,
         links: g.links.map((l) => ({ id: l.id, title: l.title, url: l.url })),
         updatedAt: serverTimestamp()
       }));
@@ -108,7 +109,7 @@ function startListening() {
     if (snap.metadata.hasPendingWrites || timer) return;      // our own edits are still on the way
     const remote = snap.docs.map((d) => {
       const x = d.data();
-      return { id: d.id, name: String(x.name || ''), collapsed: !!x.collapsed, links: Array.isArray(x.links) ? x.links : [] };
+      return { id: d.id, name: String(x.name || ''), color: String(x.color || 'blue'), collapsed: false, links: Array.isArray(x.links) ? x.links : [] };
     });
     synced = new Map(remote.map((g, i) => [g.id, sig(g, i)]));
 
