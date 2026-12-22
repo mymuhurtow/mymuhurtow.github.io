@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Omar Faruk | Link Vault: bookmarks grouped under headings</title>
-<meta name="description" content="Save the links you need, group them under headings, and open them in one tap. Your data stays on your device, or syncs when you sign in.">
+<title>Omar Faruk | Link Vault: bookmarks in folders</title>
+<meta name="description" content="Keep your important links in tidy folders, like Finder for the web. Open them in one click, on any device.">
 <meta name="author" content="Arafat Ahmed">
 <meta name="copyright" content="Arafat Ahmed">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Link Vault: your bookmarks, grouped under headings">
-<meta property="og:description" content="Save the links you need, group them under headings, and open them in one tap.">
+<meta property="og:title" content="Omar Faruk | Link Vault: bookmarks in folders">
+<meta property="og:description" content="Keep your important links in tidy folders, like Finder for the web.">
 <meta property="og:site_name" content="Omar Faruk">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="Arafat Ahmed">
@@ -17,123 +17,132 @@
 
 <!-- App mode (installable PWA) -->
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0b1018">
+<meta name="theme-color" content="#dfe6f7">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Omar Faruk">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <!-- release version: format YYYY.MM.DD.NN. Bump it on EVERY release. Keep name before content. -->
-<meta name="app-version" content="2026.12.21.05">
+<meta name="app-version" content="2026.12.22.01">
 
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="css/pwa.css">
 <link rel="stylesheet" href="css/style.css">
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Link Vault","description":"A personal bookmark manager that groups links under headings.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"en","author":{"@type":"Person","name":"Arafat Ahmed"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"Link Vault","description":"A personal bookmark manager that keeps links in folders.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"en","author":{"@type":"Person","name":"Arafat Ahmed"}}
 </script>
 </head>
 <body>
+<!-- folder artwork, reused everywhere -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+  <symbol id="i-folder" viewBox="0 0 80 64">
+    <path style="fill:var(--fb)" d="M6 10a8 8 0 0 1 8-8h18l8 8h26a8 8 0 0 1 8 8v36a8 8 0 0 1-8 8H14a8 8 0 0 1-8-8z"/>
+    <rect style="fill:var(--ff)" x="2" y="19" width="76" height="43" rx="8"/>
+    <rect fill="url(#sheen)" x="2" y="19" width="76" height="43" rx="8"/>
+  </symbol>
+</svg>
+
 <div class="blob b1" aria-hidden="true"></div>
 <div class="blob b2" aria-hidden="true"></div>
 <div class="blob b3" aria-hidden="true"></div>
 
-<header class="topbar glass">
-  <a class="brand" href="./" aria-label="Omar Faruk, home">
-    <img src="favicon.svg" alt="" width="34" height="34">
-    <span>Omar Faruk</span>
-  </a>
-  <label class="search">
-    <span data-icon="search" aria-hidden="true"></span>
-    <input id="search" type="search" placeholder="Search links and groups   ( / )" autocomplete="off" aria-label="Search links and groups">
-  </label>
-  <div class="actions main">
-    <button class="btn primary" id="add-link" type="button"><span data-icon="plus" aria-hidden="true"></span><span class="lbl">Add link</span></button>
-    <button class="btn" id="add-group" type="button"><span data-icon="folder" aria-hidden="true"></span><span class="lbl">New group</span></button>
-  </div>
-  <div class="actions tools">
-    <button class="btn icon" id="index-toggle" type="button" aria-label="Show index" aria-pressed="true" aria-controls="index" title="Hide index"><span data-icon="sidebar" aria-hidden="true"></span></button>
-    <button class="btn icon" id="theme-toggle" type="button" aria-label="Switch theme" aria-pressed="false" title="Switch theme"><span data-icon="moon" aria-hidden="true"></span></button>
-    <button class="btn icon" id="open-settings" type="button" aria-label="Menu and settings" aria-haspopup="true" aria-expanded="false" aria-controls="app-menu" title="Menu and settings"><span data-icon="gear" aria-hidden="true"></span></button>
-  </div>
+<div class="stage">
+  <div class="window glass" id="window">
 
-  <div id="app-menu" class="app-menu" hidden>
-    <p class="menu-label">View</p>
-    <button class="mrow" id="mi-index" type="button" data-keep aria-pressed="true"><span data-icon="sidebar" aria-hidden="true"></span><span class="ml">Show index</span><span class="sw" aria-hidden="true"></span></button>
-    <button class="mrow" id="mi-fav" type="button" data-keep aria-pressed="true"><span data-icon="image" aria-hidden="true"></span><span class="ml">Site icons <small>(sent to Google)</small></span><span class="sw" aria-hidden="true"></span></button>
+    <aside class="side" id="side" aria-label="Folders">
+      <div class="lights" aria-hidden="true"><i class="l r"></i><i class="l y"></i><i class="l g"></i></div>
+      <a class="brand" href="./" aria-label="Omar Faruk, home">
+        <img src="favicon.svg" alt="" width="26" height="26"><span>Omar Faruk</span>
+      </a>
+      <p class="side-label">Favorites</p>
+      <ul class="side-list" id="side-home"></ul>
+      <p class="side-label">Folders</p>
+      <ul class="side-list" id="side-folders"></ul>
+    </aside>
+    <div class="scrim" id="scrim"></div>
 
-    <p class="menu-label">Your links</p>
-    <button class="mrow" id="seed-btn" type="button"><span data-icon="folder" aria-hidden="true"></span><span class="ml">Add my saved links <small>(<span data-seed-count></span>)</small></span></button>
-    <button class="mrow" id="export-btn" type="button"><span data-icon="download" aria-hidden="true"></span><span class="ml">Export backup (JSON)</span></button>
-    <button class="mrow" id="import-btn" type="button"><span data-icon="upload" aria-hidden="true"></span><span class="ml">Import links</span></button>
+    <section class="pane">
+      <header class="toolbar">
+        <div class="lights alt" aria-hidden="true"><i class="l r"></i><i class="l y"></i><i class="l g"></i></div>
+        <button class="tb" id="side-toggle" type="button" aria-label="Show sidebar" aria-pressed="true" aria-controls="side" title="Show or hide sidebar"><span data-icon="sidebar" aria-hidden="true"></span></button>
+        <div class="navbtns">
+          <button class="tb" id="nav-back" type="button" aria-label="Back" title="Back" disabled><span data-icon="back" aria-hidden="true"></span></button>
+          <button class="tb" id="nav-fwd" type="button" aria-label="Forward" title="Forward" disabled><span data-icon="fwd" aria-hidden="true"></span></button>
+        </div>
+        <h1 class="title" id="title">All Folders</h1>
+        <div class="tb-right">
+          <div class="seg" id="seg" role="group" aria-label="View" hidden>
+            <button type="button" id="view-icons" aria-label="Icon view" title="Icon view" aria-pressed="false"><span data-icon="grid" aria-hidden="true"></span></button>
+            <button type="button" id="view-list" aria-label="List view" title="List view" aria-pressed="true"><span data-icon="list" aria-hidden="true"></span></button>
+          </div>
+          <label class="search">
+            <span data-icon="search" aria-hidden="true"></span>
+            <input id="search" type="search" placeholder="Search" autocomplete="off" aria-label="Search links and folders">
+          </label>
+          <button class="tb" id="add-btn" type="button" aria-label="New link or folder" aria-haspopup="true" title="New"><span data-icon="plus" aria-hidden="true"></span></button>
+          <button class="tb" id="open-settings" type="button" aria-label="Menu and settings" aria-haspopup="true" aria-expanded="false" aria-controls="app-menu" title="Menu and settings"><span data-icon="gear" aria-hidden="true"></span></button>
+        </div>
+      </header>
 
-    <p class="menu-label">Account</p>
-    <div id="acct-out">
-      <button class="mrow" type="button" data-signin><span data-icon="login" aria-hidden="true"></span><span class="ml">Sign in with Google <small>(sync devices)</small></span></button>
-    </div>
-    <div id="acct-in" hidden>
-      <p class="menu-note">Signed in as <b id="acct-name"></b></p>
-      <p class="menu-note"><span id="sync-status" role="status" aria-live="polite"></span></p>
-      <button class="mrow" id="signout-btn" type="button"><span data-icon="login" aria-hidden="true"></span><span class="ml">Sign out</span></button>
-    </div>
+      <main class="content" id="main" tabindex="-1"><div id="view"></div></main>
 
-    <p class="menu-label">App</p>
-    <button class="mrow" type="button" data-install hidden><span data-icon="download" aria-hidden="true"></span><span class="ml">Install app</span></button>
-    <button class="mrow" type="button" data-update data-keep><span data-icon="refresh" aria-hidden="true"></span><span class="ml">Check for updates</span></button>
-    <p class="menu-note"><span data-update-status role="status" aria-live="polite"></span></p>
-    <p class="menu-note">Version <b data-app-version></b></p>
-
-    <button class="mrow danger" id="wipe-btn" type="button"><span data-icon="trash" aria-hidden="true"></span><span class="ml">Delete all data</span></button>
-  </div>
-</header>
-<input id="import-file" type="file" accept=".json,.html,.htm,application/json,text/html" hidden>
-
-<div class="layout">
-  <nav class="index glass" id="index" aria-label="Groups" hidden>
-    <div class="index-head">
-      <p class="index-title">Index</p>
-      <button class="ib" id="index-close" type="button" aria-label="Hide index" title="Hide index"><span data-icon="close" aria-hidden="true"></span></button>
-    </div>
-    <ul id="index-list"></ul>
-  </nav>
-
-  <main id="main">
-    <section class="hero reveal">
-      <h1>Every link you need, filed where you’ll find it.</h1>
-      <p class="lead">Save links, group them under headings, open them in one tap. Everything stays on your device until you choose to sign in.</p>
-      <p class="tally"><b id="stat-groups">0</b> groups, <b id="stat-links">0</b> links saved</p>
-      <div class="sync-chip glass" id="sync-chip" data-state="off">
-        <span class="dot" aria-hidden="true"></span>
-        <span id="sync-chip-text">Sync is off. Data stays on this device</span>
-        <button class="btn small" type="button" data-signin id="chip-signin">Sign in with Google</button>
-      </div>
+      <footer class="status">
+        <nav class="path" id="path" aria-label="Location"></nav>
+        <span class="count" id="count"></span>
+        <div class="sync-chip" id="sync-chip" data-state="off">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="sync-chip-text">Sync is off</span>
+          <button class="linkbtn" type="button" data-signin id="chip-signin">Sign in</button>
+        </div>
+      </footer>
     </section>
+  </div>
 
-    <section id="groups" class="groups" aria-live="polite" aria-label="Link groups"></section>
-
-    <section id="empty" class="empty glass" hidden>
-      <h2>No groups yet</h2>
-      <p>Create a heading such as Courses, Jobs or Tools, then add links under it.</p>
-      <div class="row">
-        <button class="btn primary" id="empty-add-group" type="button"><span data-icon="folder" aria-hidden="true"></span><span>Create first group</span></button>
-        <button class="btn" id="load-starter" type="button">Load my saved links (<span data-seed-count></span>)</button>
-      </div>
-    </section>
-  </main>
+  <footer class="site-credit">
+    <p>Copyright © <span id="credit-year">2026</span> | All rights reserved.</p>
+    <p>Developed By - <a href="https://wa.me/8801786945337" target="_blank" rel="noopener noreferrer">Arafat Ahmed</a></p>
+  </footer>
 </div>
-
-<footer class="site-credit glass">
-  <p>Copyright © <span id="credit-year">2026</span> | All rights reserved.</p>
-  <p>Developed By - <a href="https://wa.me/8801786945337" target="_blank" rel="noopener noreferrer">Arafat Ahmed</a></p>
-</footer>
 <script>document.getElementById('credit-year').textContent = new Date().getFullYear();</script>
 
+<!-- Gear menu -->
+<div id="app-menu" class="app-menu" hidden>
+  <p class="menu-label">View</p>
+  <button class="mrow" id="mi-side" type="button" data-keep aria-pressed="true"><span data-icon="sidebar" aria-hidden="true"></span><span class="ml">Show sidebar</span><span class="sw" aria-hidden="true"></span></button>
+  <button class="mrow" id="mi-dark" type="button" data-keep aria-pressed="false"><span data-icon="moon" aria-hidden="true"></span><span class="ml">Dark appearance</span><span class="sw" aria-hidden="true"></span></button>
+  <button class="mrow" id="mi-fav" type="button" data-keep aria-pressed="true"><span data-icon="image" aria-hidden="true"></span><span class="ml">Site icons <small>(fetched from Google)</small></span><span class="sw" aria-hidden="true"></span></button>
+
+  <p class="menu-label">Your links</p>
+  <button class="mrow" id="import-btn" type="button"><span data-icon="upload" aria-hidden="true"></span><span class="ml">Import links… <small>(you choose what to add)</small></span></button>
+  <button class="mrow" id="export-btn" type="button"><span data-icon="download" aria-hidden="true"></span><span class="ml">Export backup (JSON)</span></button>
+
+  <p class="menu-label">Account</p>
+  <div id="acct-out">
+    <button class="mrow" type="button" data-signin><span data-icon="login" aria-hidden="true"></span><span class="ml">Sign in with Google <small>(sync devices)</small></span></button>
+  </div>
+  <div id="acct-in" hidden>
+    <p class="menu-note">Signed in as <b id="acct-name"></b></p>
+    <p class="menu-note"><span id="sync-status" role="status" aria-live="polite"></span></p>
+    <button class="mrow" id="signout-btn" type="button"><span data-icon="login" aria-hidden="true"></span><span class="ml">Sign out</span></button>
+  </div>
+
+  <p class="menu-label">App</p>
+  <button class="mrow" type="button" data-install hidden><span data-icon="download" aria-hidden="true"></span><span class="ml">Install app</span></button>
+  <button class="mrow" type="button" data-update data-keep><span data-icon="refresh" aria-hidden="true"></span><span class="ml">Check for updates</span></button>
+  <p class="menu-note"><span data-update-status role="status" aria-live="polite"></span></p>
+  <p class="menu-note">Version <b data-app-version></b></p>
+
+  <button class="mrow danger" id="wipe-btn" type="button"><span data-icon="trash" aria-hidden="true"></span><span class="ml">Delete all data</span></button>
+</div>
+<input id="import-file" type="file" accept=".json,.html,.htm,application/json,text/html" hidden>
+
 <!-- Dialog: add / edit link -->
-<dialog id="link-dialog" class="modal glass" aria-labelledby="link-dialog-title">
+<dialog id="link-dialog" class="modal" aria-labelledby="link-dialog-title">
   <form id="link-form" novalidate>
     <h2 id="link-dialog-title">New link</h2>
     <label class="field"><span>URL</span>
@@ -142,49 +151,68 @@
     <label class="field"><span>Name <small>(optional, defaults to the site name)</small></span>
       <input id="lf-title" type="text" maxlength="120" autocomplete="off" placeholder="For example: Canva">
     </label>
-    <label class="field"><span>Group</span>
+    <label class="field"><span>Folder</span>
       <select id="lf-group"></select>
     </label>
-    <label class="field" id="lf-new-wrap" hidden><span>New group name</span>
+    <label class="field" id="lf-new-wrap" hidden><span>New folder name</span>
       <input id="lf-newgroup" type="text" maxlength="80" autocomplete="off" placeholder="For example: Design tools">
     </label>
     <p id="lf-error" class="error" role="alert"></p>
     <div class="row end">
-      <button class="btn danger left" type="button" id="lf-delete" hidden>Delete link</button>
+      <button class="btn danger left" type="button" id="lf-delete" hidden>Delete</button>
       <button class="btn" type="button" data-close>Cancel</button>
-      <button class="btn primary" type="submit">Save link</button>
+      <button class="btn primary" type="submit">Save</button>
     </div>
   </form>
 </dialog>
 
-<!-- Dialog: create / rename group -->
-<dialog id="group-dialog" class="modal glass" aria-labelledby="group-dialog-title">
+<!-- Dialog: create / edit folder -->
+<dialog id="group-dialog" class="modal" aria-labelledby="group-dialog-title">
   <form id="group-form" novalidate>
-    <h2 id="group-dialog-title">New group</h2>
-    <label class="field"><span>Group name (heading)</span>
+    <h2 id="group-dialog-title">New folder</h2>
+    <label class="field"><span>Folder name</span>
       <input id="gf-name" type="text" maxlength="80" autocomplete="off" placeholder="For example: My courses" required>
     </label>
+    <div class="field"><span id="gf-color-label">Color</span>
+      <div class="swatches" id="gf-colors" role="radiogroup" aria-labelledby="gf-color-label"></div>
+    </div>
     <p id="gf-error" class="error" role="alert"></p>
     <div class="row end">
       <button class="btn" type="button" data-close>Cancel</button>
-      <button class="btn primary" type="submit">Save group</button>
+      <button class="btn primary" type="submit">Save</button>
     </div>
   </form>
 </dialog>
 
 <!-- Dialog: confirm -->
-<dialog id="confirm-dialog" class="modal glass" aria-labelledby="confirm-title">
+<dialog id="confirm-dialog" class="modal" aria-labelledby="confirm-title">
   <h2 id="confirm-title">Are you sure?</h2>
   <p id="confirm-text"></p>
   <div class="row end">
-    <button class="btn" type="button" data-close>Keep it</button>
+    <button class="btn" type="button" data-close>Cancel</button>
     <button class="btn danger" type="button" id="confirm-ok">Delete</button>
   </div>
 </dialog>
 
-<div id="toast" class="toast glass" role="status" aria-live="polite" hidden></div>
+<!-- Dialog: choose what to import -->
+<dialog id="pick-dialog" class="modal wide" aria-labelledby="pick-title">
+  <h2 id="pick-title">Choose what to add</h2>
+  <p class="hint" id="pick-sub"></p>
+  <div class="pick-tools">
+    <input id="pick-q" type="search" placeholder="Filter this list" autocomplete="off" aria-label="Filter this list">
+    <button class="btn small" type="button" id="pick-all">Select all</button>
+    <button class="btn small" type="button" id="pick-none">Select none</button>
+    <button class="btn small" type="button" id="pick-clean">Untick personal-looking</button>
+  </div>
+  <div class="pick-list" id="pick-list"></div>
+  <div class="row end">
+    <button class="btn" type="button" data-close>Cancel</button>
+    <button class="btn primary" type="button" id="pick-add">Add selected</button>
+  </div>
+</dialog>
 
-<script defer src="js/seed.js"></script>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
 <script defer src="js/main.js"></script>
 <script defer src="js/pwa.js"></script>
 <script type="module" src="js/cloud.js"></script>

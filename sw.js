@@ -4,8 +4,8 @@
 // - icons, CSS, JS, fonts and the Firebase SDK: served fast from cache and refreshed in the background
 // - Firebase / API calls to other hosts are never cached
 // Keep this file at the project root so it controls the whole app. Use relative paths only.
-const V = 'app-v3';   // change only when the SHELL list changes; normal releases do not need it
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'favicon.svg', 'css/style.css', 'css/pwa.css', 'js/seed.js', 'js/main.js', 'js/cloud.js', 'js/firebase-config.js', 'js/pwa.js'];
+const V = 'app-v4';   // change only when the SHELL list changes; normal releases do not need it
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'favicon.svg', 'css/style.css', 'css/pwa.css', 'js/main.js', 'js/cloud.js', 'js/firebase-config.js', 'js/pwa.js'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
